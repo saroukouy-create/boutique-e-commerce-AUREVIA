@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 .firecrawl/
+config.local.php
 
 # Editor directories and files
 .vscode/*

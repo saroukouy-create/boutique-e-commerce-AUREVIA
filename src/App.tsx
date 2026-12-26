@@ -22,42 +22,10 @@ import {aureviaTheme} from './aurevia';
 import {importedProducts, type Category, type Product} from './catalog';
 
 type CartLine = {productId: string; quantity: number};
+type CheckoutDetails = {email: string; termsAccepted: boolean};
+type StoreConfig = {checkoutAvailable: boolean; termsUrl: string | null; privacyUrl: string | null};
 
-const demoProducts: Product[] = [
-  {
-    id: 'qrevo-maxv',
-    brand: 'Roborock',
-    name: 'Qrevo MaxV',
-    description: 'Robot aspirateur laveur avec station tout-en-un',
-    price: 799,
-    category: 'robots',
-    label: 'Sélection',
-    image: 'https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85',
-    popularity: 6,
-  },
-  {
-    id: 'dreame-l20',
-    brand: 'Dreame',
-    name: 'L20 Ultra',
-    description: 'Nettoyage autonome pour les sols du quotidien',
-    price: 749,
-    category: 'robots',
-    label: 'À découvrir',
-    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=960&q=85',
-    popularity: 5,
-    isNew: true,
-  },
-  {
-    id: 'dyson-v15',
-    brand: 'Dyson',
-    name: 'V15 Detect',
-    description: 'Aspirateur balai sans fil, format léger',
-    price: 649,
-    category: 'nettoyage',
-    label: 'Best-seller',
-    image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=960&q=85',
-    popularity: 4,
-  },
+const verifiedProducts: Product[] = [
   {
     id: 'moulinex-companion',
     brand: 'Moulinex',
@@ -80,17 +48,6 @@ const demoProducts: Product[] = [
     image: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85',
     popularity: 2,
     isNew: true,
-  },
-  {
-    id: 'philips-barista',
-    brand: 'Philips',
-    name: 'Barista Brew',
-    description: 'Machine à café pensée pour les matins calmes',
-    price: 349,
-    category: 'maison',
-    label: 'Maison',
-    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85',
-    popularity: 1,
   },
 ];
 
@@ -253,7 +210,31 @@ const iRobotProducts: Product[] = [
   },
 ];
 
-const products: Product[] = [...demoProducts, ...iRobotProducts, ...importedProducts];
+// The build-time catalog exporter reads this exact list for server-side price checks.
+// oxlint-disable-next-line react/only-export-components
+export const products: Product[] = [...verifiedProducts, ...iRobotProducts, ...importedProducts];
+const cartStorageKey = 'aurevia-cart-v1';
+
+function loadSavedCart(): CartLine[] {
+  try {
+    const saved = window.localStorage.getItem(cartStorageKey);
+    if (!saved) return [];
+    const parsed: unknown = JSON.parse(saved);
+    if (!Array.isArray(parsed)) return [];
+    return parsed
+      .filter((line): line is CartLine =>
+        typeof line?.productId === 'string'
+        && products.some((product) => product.id === line.productId)
+        && Number.isInteger(line.quantity)
+        && line.quantity > 0
+        && line.quantity <= 10,
+      )
+      .slice(0, 30);
+  } catch {
+    return [];
+  }
+}
+
 const brandNames = [...new Set(products.map((product) => product.brand))]
   .filter((brand) => brand !== 'iRobot')
   .sort((a, b) => a.localeCompare(b, 'fr-FR'));
@@ -382,7 +363,7 @@ function ProductCard({
       <VStack as="figure" className="product-visual" gap={0}>
         <img src={product.image} alt="" loading="lazy" />
         <Text as="p" type="label" className="product-tag">
-          {product.isNew ? 'Nouveauté démo' : product.label}
+          {product.isNew ? 'Nouveauté' : product.label}
         </Text>
         <button
           type="button"
@@ -424,17 +405,25 @@ function ProductCard({
 
 function CartDrawer({
   cart,
+  checkoutConfig,
+  checkoutError,
+  isCheckingOut,
   onClose,
   onQuantityChange,
   onRemove,
   onCheckout,
 }: {
   cart: CartLine[];
+  checkoutConfig: StoreConfig | null;
+  checkoutError: string;
+  isCheckingOut: boolean;
   onClose: () => void;
   onQuantityChange: (productId: string, delta: number) => void;
   onRemove: (productId: string) => void;
-  onCheckout: () => void;
+  onCheckout: (details: CheckoutDetails) => void;
 }) {
+  const [email, setEmail] = useState('');
+  const [termsAccepted, setTermsAccepted] = useState(false);
   const cartItems = cart
     .map((line) => ({
       line,
@@ -445,6 +434,10 @@ function CartDrawer({
     (sum, {line, product}) => sum + line.quantity * product.price,
     0,
   );
+  const handleCheckout = (event: FormEvent<HTMLElement>) => {
+    event.preventDefault();
+    onCheckout({email, termsAccepted});
+  };
 
   return (
     <VStack as="aside" className="cart-layer" gap={0}>
@@ -535,12 +528,67 @@ function CartDrawer({
                 </Text>
               </HStack>
               <Text as="p" type="supporting" color="secondary">
-                Livraison et taxes à confirmer selon le fournisseur.
+                Les frais de livraison définitifs seront affichés avant le paiement.
               </Text>
-              <Button label="Continuer vers le paiement" variant="primary" onClick={onCheckout} />
+              <HStack as="form" className="checkout-form" gap={3} onSubmit={handleCheckout}>
+                <TextInput
+                  label="Votre adresse e-mail"
+                  type="email"
+                  value={email}
+                  onChange={setEmail}
+                  placeholder="nom@exemple.fr"
+                  isRequired
+                />
+                <label className="terms-field">
+                  <input
+                    type="checkbox"
+                    checked={termsAccepted}
+                    onChange={(event) => setTermsAccepted(event.target.checked)}
+                    required
+                  />
+                  <Text as="span">
+                    J’accepte les{' '}
+                    {checkoutConfig?.termsUrl ? (
+                      <Link href={checkoutConfig.termsUrl} target="_blank" rel="noreferrer">
+                        conditions de vente
+                      </Link>
+                    ) : (
+                      'conditions de vente'
+                    )}{' '}
+                    et la{' '}
+                    {checkoutConfig?.privacyUrl ? (
+                      <Link href={checkoutConfig.privacyUrl} target="_blank" rel="noreferrer">
+                        politique de confidentialité
+                      </Link>
+                    ) : (
+                      'politique de confidentialité'
+                    )}
+                    .
+                  </Text>
+                </label>
+                <Button
+                  label={isCheckingOut ? 'Préparation du paiement…' : 'Continuer vers Stripe'}
+                  variant="primary"
+                  type="submit"
+                  isLoading={isCheckingOut}
+                  isDisabled={!checkoutConfig?.checkoutAvailable || isCheckingOut}
+                />
+              </HStack>
               <Text as="p" type="supporting" color="secondary">
-                Le paiement Stripe n’est pas encore connecté sur cette maquette.
+                Paiement hébergé par Stripe : carte bancaire, Apple Pay ou Google Pay si disponibles.
+                Klarna s’affiche uniquement si Stripe le propose pour cette commande.
               </Text>
+              {checkoutError ? (
+                <Text as="p" role="alert" className="error-text">
+                  {checkoutError}
+                </Text>
+              ) : null}
+              {!checkoutConfig?.checkoutAvailable && !checkoutError ? (
+                <Text as="p" type="supporting" color="secondary">
+                  Les commandes ouvriront après configuration des informations légales, de la livraison
+                  et du compte Stripe.
+                </Text>
+              ) : null}
             </VStack>
           </>
         )}
@@ -549,15 +597,304 @@ function CartDrawer({
   );
 }
 
+type AdminProduct = {
+  id: string;
+  name: string;
+  sku: string;
+  price: number;
+  stockQuantity: number;
+};
+
+type AdminOrder = {
+  id: string;
+  status: string;
+  customer_email: string | null;
+  customer_name: string | null;
+  shipping_details: {address?: {line1?: string; line2?: string; postal_code?: string; city?: string; country?: string}} | null;
+  subtotal_cents: number;
+  shipping_cents: number;
+  total_cents: number;
+  created_at: string;
+  items: {name: string; sku: string; quantity: number; unitPriceCents: number}[];
+};
+
+type AdminData = {products: AdminProduct[]; orders: AdminOrder[]};
+
+function AdminDashboard() {
+  const [token, setToken] = useState('');
+  const [data, setData] = useState<AdminData | null>(null);
+  const [stockValues, setStockValues] = useState<Record<string, string>>({});
+  const [search, setSearch] = useState('');
+  const [error, setError] = useState('');
+  const [message, setMessage] = useState('');
+  const [isLoading, setIsLoading] = useState(false);
+  const [savingProductId, setSavingProductId] = useState('');
+
+  const loadData = async (event?: FormEvent<HTMLElement>) => {
+    event?.preventDefault();
+    setError('');
+    setMessage('');
+    setIsLoading(true);
+    try {
+      const response = await fetch('/api/admin-data.php', {
+        headers: {Authorization: `Bearer ${token}`},
+      });
+      const result = (await response.json()) as AdminData & {error?: string};
+      if (!response.ok) throw new Error(result.error ?? 'Accès à la gestion refusé.');
+      setData(result);
+      setStockValues(Object.fromEntries(result.products.map((product) => [product.id, String(product.stockQuantity)])));
+    } catch (loadError) {
+      setData(null);
+      setError(loadError instanceof Error ? loadError.message : 'Les données de gestion sont indisponibles.');
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const saveStock = async (product: AdminProduct) => {
+    setError('');
+    setMessage('');
+    setSavingProductId(product.id);
+    try {
+      const response = await fetch('/api/admin-inventory.php', {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          productId: product.id,
+          stockQuantity: stockValues[product.id],
+        }),
+      });
+      const result = (await response.json()) as {error?: string; stockQuantity?: number};
+      if (!response.ok) throw new Error(result.error ?? 'Le stock n’a pas pu être enregistré.');
+      setData((current) => current
+        ? {
+            ...current,
+            products: current.products.map((item) =>
+              item.id === product.id ? {...item, stockQuantity: result.stockQuantity ?? item.stockQuantity} : item,
+            ),
+          }
+        : current);
+      setMessage(`Stock mis à jour pour ${product.name}.`);
+    } catch (saveError) {
+      setError(saveError instanceof Error ? saveError.message : 'Le stock n’a pas pu être enregistré.');
+    } finally {
+      setSavingProductId('');
+    }
+  };
+
+  const visibleProducts = (data?.products ?? []).filter((product) =>
+    `${product.name} ${product.sku}`.toLocaleLowerCase('fr-FR').includes(search.trim().toLocaleLowerCase('fr-FR')),
+  );
+
+  return (
+    <Theme theme={themes.neutral} mode="light">
+      <Theme theme={aureviaTheme} mode="light">
+        <VStack as="main" className="admin-view" gap={5}>
+          <VStack className="admin-content" gap={4}>
+            <HStack className="admin-heading" justify="between" wrap="wrap" vAlign="end">
+              <VStack gap={1}>
+                <Text as="p" type="label" color="secondary">AUREVIA</Text>
+                <Heading level={1}>Gestion de la boutique</Heading>
+              </VStack>
+              <Link href="/" color="inherit">Retour à la boutique</Link>
+            </HStack>
+            {!data ? (
+              <HStack as="form" className="admin-login" gap={2} onSubmit={loadData}>
+                <TextInput
+                  label="Jeton d’administration"
+                  type="password"
+                  value={token}
+                  onChange={setToken}
+                  isRequired
+                />
+                <Button label="Ouvrir la gestion" variant="primary" type="submit" isLoading={isLoading} />
+              </HStack>
+            ) : (
+              <>
+                <HStack className="admin-section-heading" justify="between" wrap="wrap" vAlign="center">
+                  <Heading level={2}>Stocks</Heading>
+                  <TextInput
+                    label="Rechercher un produit"
+                    type="search"
+                    value={search}
+                    onChange={setSearch}
+                    placeholder="Nom ou référence"
+                  />
+                </HStack>
+                <VStack as="ul" className="admin-product-list" gap={2}>
+                  {visibleProducts.map((product) => (
+                    <HStack as="li" key={product.id} className="admin-product-row" gap={3} wrap="wrap" vAlign="center">
+                      <VStack className="admin-product-copy" gap={1}>
+                        <Text as="p" weight="semibold">{product.name}</Text>
+                        <Text as="p" type="supporting" color="secondary">
+                          {product.sku || product.id} · {formatPrice(product.price)}
+                        </Text>
+                      </VStack>
+                      <TextInput
+                        label={`Stock de ${product.name}`}
+                        type="text"
+                        inputMode="numeric"
+                        value={stockValues[product.id] ?? '0'}
+                        onChange={(value) => setStockValues((current) => ({...current, [product.id]: value}))}
+                      />
+                      <Button
+                        label="Enregistrer"
+                        variant="secondary"
+                        isLoading={savingProductId === product.id}
+                        isDisabled={savingProductId !== '' && savingProductId !== product.id}
+                        onClick={() => void saveStock(product)}
+                      />
+                    </HStack>
+                  ))}
+                </VStack>
+                <VStack gap={3}>
+                  <HStack className="admin-section-heading" justify="between" wrap="wrap" vAlign="center">
+                    <Heading level={2}>Commandes récentes</Heading>
+                    <Button label="Actualiser" variant="secondary" onClick={() => void loadData()} />
+                  </HStack>
+                  {data.orders.length === 0 ? (
+                    <Text as="p" color="secondary">Aucune commande enregistrée.</Text>
+                  ) : (
+                    <VStack as="ul" className="admin-order-list" gap={2}>
+                      {data.orders.map((order) => {
+                        const address = order.shipping_details?.address;
+                        return (
+                          <VStack as="li" key={order.id} className="admin-order" gap={2}>
+                            <HStack justify="between" wrap="wrap">
+                              <Text as="p" weight="semibold">{order.customer_name || order.customer_email || order.id}</Text>
+                              <Text as="p">{order.status.replaceAll('_', ' ')}</Text>
+                            </HStack>
+                            <Text as="p" type="supporting" color="secondary">
+                              {order.customer_email || 'E-mail en attente'} · {new Date(order.created_at).toLocaleString('fr-FR')}
+                            </Text>
+                            {order.items.map((item, index) => (
+                              <Text as="p" key={`${order.id}-${index}`} type="supporting">
+                                {item.quantity} × {item.name} — {formatPrice(item.unitPriceCents / 100)}
+                              </Text>
+                            ))}
+                            {address ? (
+                              <Text as="p" type="supporting">
+                                {[address.line1, address.line2, address.postal_code, address.city, address.country]
+                                  .filter(Boolean).join(', ')}
+                              </Text>
+                            ) : null}
+                            <Text as="p" weight="semibold">{formatPrice(order.total_cents / 100)}</Text>
+                          </VStack>
+                        );
+                      })}
+                    </VStack>
+                  )}
+                </VStack>
+              </>
+            )}
+            {error ? <Text as="p" role="alert" className="error-text">{error}</Text> : null}
+            {message ? <Text as="p" role="status">{message}</Text> : null}
+          </VStack>
+        </VStack>
+      </Theme>
+    </Theme>
+  );
+}
+
 function App() {
   const [search, setSearch] = useState('');
   const [activeCategory, setActiveCategory] = useState<Category | 'all'>('all');
   const [sortBy, setSortBy] = useState('popular');
-  const [cart, setCart] = useState<CartLine[]>([]);
+  const [cart, setCart] = useState<CartLine[]>(loadSavedCart);
   const [cartOpen, setCartOpen] = useState(false);
   const [favorites, setFavorites] = useState<Set<string>>(() => new Set());
-  const [feedback, setFeedback] = useState('');
+  const [feedback, setFeedback] = useState(() =>
+    new URLSearchParams(window.location.search).get('checkout') === 'cancel'
+      ? 'Paiement annulé. Votre panier est conservé.'
+      : '',
+  );
   const [newsletterEmail, setNewsletterEmail] = useState('');
+  const [checkoutConfig, setCheckoutConfig] = useState<StoreConfig | null>(null);
+  const [checkoutError, setCheckoutError] = useState('');
+  const [isCheckingOut, setIsCheckingOut] = useState(false);
+
+  useEffect(() => {
+    try {
+      if (cart.length === 0) window.localStorage.removeItem(cartStorageKey);
+      else window.localStorage.setItem(cartStorageKey, JSON.stringify(cart));
+    } catch (error) {
+      console.warn('Could not persist the AUREVIA cart in this browser.', error);
+    }
+  }, [cart]);
+
+  useEffect(() => {
+    let active = true;
+    fetch('/api/store-config.php')
+      .then(async (response) => {
+        if (!response.ok) throw new Error('Checkout setup is unavailable.');
+        return (await response.json()) as StoreConfig;
+      })
+      .then((config) => {
+        if (active) setCheckoutConfig(config);
+      })
+      .catch(() => {
+        if (active) setCheckoutError('Le service de commande est temporairement indisponible.');
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    const query = new URLSearchParams(window.location.search);
+    const checkoutResult = query.get('checkout');
+    const sessionId = query.get('session_id');
+    if (checkoutResult === 'cancel') {
+      window.history.replaceState({}, '', window.location.pathname + window.location.hash);
+      return;
+    }
+    if (checkoutResult !== 'success' || !sessionId) return;
+
+    let active = true;
+    const checkOrder = async () => {
+      try {
+        for (let attempt = 0; attempt < 5; attempt += 1) {
+          const response = await fetch(`/api/order-status.php?session_id=${encodeURIComponent(sessionId)}`);
+          const result = (await response.json()) as {status?: string; error?: string};
+          if (!response.ok) throw new Error(result.error ?? 'Le statut de la commande est indisponible.');
+          if (!active) return;
+          if (result.status === 'paid') {
+            setCart([]);
+            setFeedback('Paiement confirmé. Votre commande AUREVIA est enregistrée.');
+            break;
+          }
+          if (result.status === 'paid_needs_review') {
+            setFeedback('Paiement reçu. Le service client vérifie la disponibilité de votre commande.');
+            break;
+          }
+          if (result.status === 'payment_failed' || result.status === 'expired') {
+            setFeedback('Le paiement n’a pas abouti. Vous pouvez réessayer depuis votre panier.');
+            break;
+          }
+          if (attempt === 4) {
+            setFeedback('Paiement en cours de confirmation. Actualisez cette page dans quelques instants.');
+            break;
+          }
+          await new Promise((resolve) => window.setTimeout(resolve, 1200));
+        }
+      } catch (error) {
+        if (active) {
+          setFeedback(error instanceof Error ? error.message : 'Le statut de la commande est indisponible.');
+        }
+      } finally {
+        if (active) {
+          window.history.replaceState({}, '', window.location.pathname + window.location.hash);
+        }
+      }
+    };
+    void checkOrder();
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const filteredProducts = useMemo(() => {
     const query = search.trim().toLocaleLowerCase('fr-FR');
@@ -589,18 +926,27 @@ function App() {
   const addToCart = (productId: string) => {
     const product = products.find((item) => item.id === productId);
     if (!product) return;
+    const existing = cart.find((line) => line.productId === productId);
+    if (existing && existing.quantity >= 10) {
+      setFeedback('La quantité maximale par produit est de 10.');
+      return;
+    }
     setCart((current) => {
-      const existing = current.find((line) => line.productId === productId);
-      return existing
+      return current.some((line) => line.productId === productId)
         ? current.map((line) =>
             line.productId === productId ? {...line, quantity: line.quantity + 1} : line,
           )
         : [...current, {productId, quantity: 1}];
     });
-    setFeedback(`${product.name} ajouté au panier de démonstration.`);
+    setFeedback(`${product.name} ajouté au panier.`);
   };
 
   const updateQuantity = (productId: string, delta: number) => {
+    const line = cart.find((item) => item.productId === productId);
+    if (delta > 0 && line && line.quantity >= 10) {
+      setFeedback('La quantité maximale par produit est de 10.');
+      return;
+    }
     setCart((current) =>
       current
         .map((line) =>
@@ -629,6 +975,30 @@ function App() {
     setNewsletterEmail('');
   };
 
+  const handleCheckout = async ({email, termsAccepted}: CheckoutDetails) => {
+    setIsCheckingOut(true);
+    setCheckoutError('');
+    try {
+      const response = await fetch('/api/create-checkout-session.php', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          email,
+          termsAccepted,
+          items: cart.map((line) => ({productId: line.productId, quantity: line.quantity})),
+        }),
+      });
+      const result = (await response.json()) as {checkoutUrl?: string; error?: string};
+      if (!response.ok || !result.checkoutUrl) {
+        throw new Error(result.error ?? 'Le paiement n’a pas pu être préparé.');
+      }
+      window.location.assign(result.checkoutUrl);
+    } catch (error) {
+      setCheckoutError(error instanceof Error ? error.message : 'Le paiement n’a pas pu être préparé.');
+      setIsCheckingOut(false);
+    }
+  };
+
   const selectCategory = (category: Category | 'all') => {
     setActiveCategory(category);
     document.getElementById('catalogue')?.scrollIntoView({behavior: 'smooth'});
@@ -653,7 +1023,9 @@ function App() {
       >
         <VStack as="section" gap={0} className="storefront">
           <HStack as="aside" className="demo-notice" justify="center" role="note">
-            Maquette de démonstration : visuels, prix et disponibilités à confirmer avant toute vente.
+            {checkoutConfig?.checkoutAvailable
+              ? 'Boutique AUREVIA — paiement sécurisé hébergé par Stripe.'
+              : 'Boutique AUREVIA — ouverture des commandes après configuration du stock et des informations obligatoires.'}
           </HStack>
 
           <VStack as="section" className="hero" id="accueil" gap={0}>
@@ -802,8 +1174,8 @@ function App() {
               </VStack>
             )}
             <p className="catalogue-disclaimer">
-              Prix indicatifs de maquette. Stocks, caractéristiques et prix définitifs à confirmer auprès
-              des fournisseurs. Visuels génériques illustratifs.
+              Les disponibilités sont confirmées au moment de la commande. Les visuels du catalogue sont
+              illustratifs.
             </p>
           </VStack>
 
@@ -908,13 +1280,14 @@ function App() {
                   CGV, mentions légales, confidentialité, cookies, livraison et retours à rédiger et valider.
                 </Text>
                 <Text as="p" color="secondary">
-                  Paiements Stripe, suivi de commande et fournisseurs à configurer.
+                  Le compte Stripe, les stocks, les frais de livraison et les informations légales doivent
+                  être configurés avant l’ouverture des commandes.
                 </Text>
               </VStack>
             </HStack>
             <HStack className="footer-bottom" justify="between" wrap="wrap">
               <Text as="p" type="supporting">
-                © AUREVIA — Maquette de boutique, non ouverte à la vente.
+                © AUREVIA — Boutique en ligne.
               </Text>
               <Text as="p" type="supporting">
                 Les marques appartiennent à leurs propriétaires respectifs.
@@ -933,14 +1306,15 @@ function App() {
         {cartOpen ? (
           <CartDrawer
             cart={cart}
+            checkoutConfig={checkoutConfig}
+            checkoutError={checkoutError}
+            isCheckingOut={isCheckingOut}
             onClose={() => setCartOpen(false)}
             onQuantityChange={updateQuantity}
             onRemove={(productId) =>
               setCart((current) => current.filter((line) => line.productId !== productId))
             }
-            onCheckout={() =>
-              setFeedback('Le paiement Stripe doit être configuré avant toute commande réelle.')
-            }
+            onCheckout={handleCheckout}
           />
         ) : null}
         </AppShell>
@@ -949,4 +1323,8 @@ function App() {
   );
 }
 
-export default App;
+function EntryPoint() {
+  return window.location.pathname === '/admin' ? <AdminDashboard /> : <App />;
+}
+
+export default EntryPoint;

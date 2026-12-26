@@ -1,0 +1,5 @@
+Options -Indexes
+
+<FilesMatch "^(common\.php|config(\.local)?\.php|config\.example\.php|schema\.sql|catalog\.json)$">
+  Require all denied
+</FilesMatch>

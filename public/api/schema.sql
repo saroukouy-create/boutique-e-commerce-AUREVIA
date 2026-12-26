@@ -1,0 +1,34 @@
+CREATE TABLE IF NOT EXISTS inventory (
+  product_id VARCHAR(191) NOT NULL PRIMARY KEY,
+  stock_quantity INT UNSIGNED NOT NULL DEFAULT 0,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS orders (
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  stripe_session_id VARCHAR(255) NULL UNIQUE,
+  status VARCHAR(32) NOT NULL,
+  customer_email VARCHAR(254) NULL,
+  customer_name VARCHAR(255) NULL,
+  shipping_details LONGTEXT NULL,
+  subtotal_cents INT UNSIGNED NOT NULL,
+  shipping_cents INT UNSIGNED NOT NULL,
+  total_cents INT UNSIGNED NOT NULL,
+  session_expires_at DATETIME NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX orders_status_created (status, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS order_items (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  order_id CHAR(36) NOT NULL,
+  product_id VARCHAR(191) NOT NULL,
+  product_name VARCHAR(255) NOT NULL,
+  sku VARCHAR(191) NOT NULL DEFAULT '',
+  quantity SMALLINT UNSIGNED NOT NULL,
+  unit_price_cents INT UNSIGNED NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX order_items_order_id (order_id),
+  CONSTRAINT order_items_order_fk FOREIGN KEY (order_id) REFERENCES orders (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

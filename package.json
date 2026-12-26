@@ -5,8 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "catalog:export": "node scripts/export-catalog.mjs",
+    "build": "npm run catalog:export && tsc -b && vite build",
     "lint": "oxlint",
+    "test:php": "npm run catalog:export && php tests/api_test.php",
+    "setup:local": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup-local.ps1",
     "preview": "vite preview"
   },
   "dependencies": {
