@@ -75,6 +75,8 @@ npm run build
 
 Le build exporte le catalogue courant de 192 produits dans `public/api/catalog.json`, puis Vite le copie dans `dist/api`. Les quatre anciennes fiches de démonstration non vérifiées ont été retirées. Les prix de commande sont recalculés côté serveur à partir de ce catalogue; le navigateur ne peut pas imposer un prix.
 
+Chaque produit reçoit une illustration vectorielle originale distincte, stockée dans `public/images/products` et servie localement. Les visuels sont générés par référence au build, sans dépendance à un CDN ; ils illustrent la catégorie et ne remplacent pas les photos exactes des modèles.
+
 ## Gestion de la boutique
 
 - `/admin` : saisir le jeton `admin_token` pour consulter les commandes et régler les stocks.

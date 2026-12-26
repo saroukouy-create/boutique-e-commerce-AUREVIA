@@ -7,8 +7,8 @@
     "price": 699.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=960&q=85",
-    "popularity": 3
+    "popularity": 3,
+    "image": "/images/products/moulinex-companion.svg"
   },
   {
     "id": "ninja-dual-zone",
@@ -18,9 +18,9 @@
     "price": 229.99,
     "category": "cuisine",
     "label": "À découvrir",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 2,
-    "isNew": true
+    "isNew": true,
+    "image": "/images/products/ninja-dual-zone.svg"
   },
   {
     "id": "irobot-max-875-black",
@@ -30,8 +30,8 @@
     "price": 1199,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 20
+    "popularity": 20,
+    "image": "/images/products/irobot-max-875-black.svg"
   },
   {
     "id": "irobot-mini-slimcharge-white",
@@ -41,8 +41,8 @@
     "price": 299,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 19
+    "popularity": 19,
+    "image": "/images/products/irobot-mini-slimcharge-white.svg"
   },
   {
     "id": "irobot-max-875-white",
@@ -52,8 +52,8 @@
     "price": 1199,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 18
+    "popularity": 18,
+    "image": "/images/products/irobot-max-875-white.svg"
   },
   {
     "id": "irobot-plus-675-white",
@@ -63,8 +63,8 @@
     "price": 799,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 17
+    "popularity": 17,
+    "image": "/images/products/irobot-plus-675-white.svg"
   },
   {
     "id": "irobot-plus-615",
@@ -74,8 +74,8 @@
     "price": 699,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 16
+    "popularity": 16,
+    "image": "/images/products/irobot-plus-615.svg"
   },
   {
     "id": "irobot-max-775-white",
@@ -85,8 +85,8 @@
     "price": 899,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 15
+    "popularity": 15,
+    "image": "/images/products/irobot-max-775-white.svg"
   },
   {
     "id": "irobot-max-775-black",
@@ -96,8 +96,8 @@
     "price": 899,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 14
+    "popularity": 14,
+    "image": "/images/products/irobot-max-775-black.svg"
   },
   {
     "id": "irobot-plus-575-black",
@@ -107,8 +107,8 @@
     "price": 699,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 13
+    "popularity": 13,
+    "image": "/images/products/irobot-plus-575-black.svg"
   },
   {
     "id": "irobot-plus-515-black",
@@ -118,8 +118,8 @@
     "price": 599,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 12
+    "popularity": 12,
+    "image": "/images/products/irobot-plus-515-black.svg"
   },
   {
     "id": "irobot-plus-415-black",
@@ -129,8 +129,8 @@
     "price": 499,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 11
+    "popularity": 11,
+    "image": "/images/products/irobot-plus-415-black.svg"
   },
   {
     "id": "irobot-115-autoempty-black",
@@ -140,8 +140,8 @@
     "price": 349,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 10
+    "popularity": 10,
+    "image": "/images/products/irobot-115-autoempty-black.svg"
   },
   {
     "id": "irobot-115-combo-black",
@@ -151,8 +151,8 @@
     "price": 249,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 9
+    "popularity": 9,
+    "image": "/images/products/irobot-115-combo-black.svg"
   },
   {
     "id": "irobot-mini-autoempty-rose",
@@ -162,8 +162,8 @@
     "price": 399,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 8
+    "popularity": 8,
+    "image": "/images/products/irobot-mini-autoempty-rose.svg"
   },
   {
     "id": "irobot-mini-autoempty-mint",
@@ -173,8 +173,8 @@
     "price": 399,
     "category": "robots",
     "label": "Robot",
-    "image": "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85",
-    "popularity": 7
+    "popularity": 7,
+    "image": "/images/products/irobot-mini-autoempty-mint.svg"
   },
   {
     "id": "catalog-boulanger-cook-expert-xl-connect-platine-18914",
@@ -184,9 +184,9 @@
     "price": 1599,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Cook Expert XL Connect Platine 18914"
+    "sku": "Cook Expert XL Connect Platine 18914",
+    "image": "/images/products/catalog-boulanger-cook-expert-xl-connect-platine-18914.svg"
   },
   {
     "id": "catalog-boulanger-cs4200-xl-blanc-presse-agrume-85426f",
@@ -196,9 +196,9 @@
     "price": 449.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS4200 XL BLANC + PRESSE AGRUME 85426F"
+    "sku": "CS4200 XL BLANC + PRESSE AGRUME 85426F",
+    "image": "/images/products/catalog-boulanger-cs4200-xl-blanc-presse-agrume-85426f.svg"
   },
   {
     "id": "catalog-boulanger-cook-expert-chrome-mat-18900",
@@ -208,9 +208,9 @@
     "price": 1299,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Cook Expert Chrome Mat 18900"
+    "sku": "Cook Expert Chrome Mat 18900",
+    "image": "/images/products/catalog-boulanger-cook-expert-chrome-mat-18900.svg"
   },
   {
     "id": "catalog-boulanger-18373f-cs-3200-xl-noir",
@@ -220,9 +220,9 @@
     "price": 299.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "18373F CS 3200 XL Noir"
+    "sku": "18373F CS 3200 XL Noir",
+    "image": "/images/products/catalog-boulanger-18373f-cs-3200-xl-noir.svg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp23-140gy",
@@ -232,9 +232,9 @@
     "price": 74.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MULTIPRO GO FDP23.140GY"
+    "sku": "MULTIPRO GO FDP23.140GY",
+    "image": "/images/products/catalog-boulanger-multipro-go-fdp23-140gy.svg"
   },
   {
     "id": "catalog-boulanger-companion-xl-14-fonctions-hf840110",
@@ -244,9 +244,9 @@
     "price": 599.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Companion XL 14 fonctions HF840110"
+    "sku": "Companion XL 14 fonctions HF840110",
+    "image": "/images/products/catalog-boulanger-companion-xl-14-fonctions-hf840110.svg"
   },
   {
     "id": "catalog-boulanger-multipro-compact-fdm302ss",
@@ -256,9 +256,9 @@
     "price": 116.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Multipro Compact FDM302SS"
+    "sku": "Multipro Compact FDM302SS",
+    "image": "/images/products/catalog-boulanger-multipro-compact-fdm302ss.svg"
   },
   {
     "id": "catalog-boulanger-multifonction-multitalent3-noir-mfq37480",
@@ -268,9 +268,9 @@
     "price": 129.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Multifonction MultiTalent3 Noir MFQ37480"
+    "sku": "Multifonction MultiTalent3 Noir MFQ37480",
+    "image": "/images/products/catalog-boulanger-multifonction-multitalent3-noir-mfq37480.svg"
   },
   {
     "id": "catalog-boulanger-fdp31-360gy-multipro-compact",
@@ -280,9 +280,9 @@
     "price": 89.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FDP31.360GY Multipro compact"
+    "sku": "FDP31.360GY Multipro compact",
+    "image": "/images/products/catalog-boulanger-fdp31-360gy-multipro-compact.svg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp23-380gr",
@@ -292,9 +292,9 @@
     "price": 99.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MULTIPRO GO FDP23.380GR"
+    "sku": "MULTIPRO GO FDP23.380GR",
+    "image": "/images/products/catalog-boulanger-multipro-go-fdp23-380gr.svg"
   },
   {
     "id": "catalog-boulanger-multipro-onetouch-fdm73-480ss-blender",
@@ -304,9 +304,9 @@
     "price": 179.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MultiPro OneTouch FDM73.480SS + blender"
+    "sku": "MultiPro OneTouch FDM73.480SS + blender",
+    "image": "/images/products/catalog-boulanger-multipro-onetouch-fdm73-480ss-blender.svg"
   },
   {
     "id": "catalog-boulanger-18250f-mini-plus-blanc",
@@ -316,9 +316,9 @@
     "price": 199.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "18250F Mini Plus Blanc"
+    "sku": "18250F Mini Plus Blanc",
+    "image": "/images/products/catalog-boulanger-18250f-mini-plus-blanc.svg"
   },
   {
     "id": "catalog-boulanger-fdm71-450ss-multipro-express",
@@ -328,9 +328,9 @@
     "price": 180.09,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FDM71.450SS MultiPro Express+"
+    "sku": "FDM71.450SS MultiPro Express+",
+    "image": "/images/products/catalog-boulanger-fdm71-450ss-multipro-express.svg"
   },
   {
     "id": "catalog-boulanger-fp542111-double-force-compact-blanc",
@@ -340,9 +340,9 @@
     "price": 99.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FP542111 Double force compact blanc"
+    "sku": "FP542111 Double force compact blanc",
+    "image": "/images/products/catalog-boulanger-fp542111-double-force-compact-blanc.svg"
   },
   {
     "id": "catalog-boulanger-soleil-pepper-fp345e10",
@@ -352,9 +352,9 @@
     "price": 79.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "soleil pepper FP345E10"
+    "sku": "soleil pepper FP345E10",
+    "image": "/images/products/catalog-boulanger-soleil-pepper-fp345e10.svg"
   },
   {
     "id": "catalog-boulanger-rm-l4",
@@ -364,9 +364,9 @@
     "price": 39.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "RM L4"
+    "sku": "RM L4",
+    "image": "/images/products/catalog-boulanger-rm-l4.svg"
   },
   {
     "id": "catalog-boulanger-multifonction-soleil-pepper-do3454f0",
@@ -376,9 +376,9 @@
     "price": 79.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Multifonction SOLEIL PEPPER DO3454F0"
+    "sku": "Multifonction SOLEIL PEPPER DO3454F0",
+    "image": "/images/products/catalog-boulanger-multifonction-soleil-pepper-do3454f0.svg"
   },
   {
     "id": "catalog-boulanger-cs-5200-xl-blanc-18590f",
@@ -388,9 +388,9 @@
     "price": 499,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS 5200 XL Blanc 18590F"
+    "sku": "CS 5200 XL Blanc 18590F",
+    "image": "/images/products/catalog-boulanger-cs-5200-xl-blanc-18590f.svg"
   },
   {
     "id": "catalog-boulanger-cs-5200-xl-premium-chrome-brillant",
@@ -400,9 +400,9 @@
     "price": 649.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS 5200 XL Premium Chrome Brillant"
+    "sku": "CS 5200 XL Premium Chrome Brillant",
+    "image": "/images/products/catalog-boulanger-cs-5200-xl-premium-chrome-brillant.svg"
   },
   {
     "id": "catalog-boulanger-cook-expert-xl-platine-18909",
@@ -412,9 +412,9 @@
     "price": 1499,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Cook Expert XL Platine 18909"
+    "sku": "Cook Expert XL Platine 18909",
+    "image": "/images/products/catalog-boulanger-cook-expert-xl-platine-18909.svg"
   },
   {
     "id": "catalog-boulanger-multipro-xpress-fdp65a-590si",
@@ -424,9 +424,9 @@
     "price": 179.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MULTIPRO XPRESS FDP65A.590SI"
+    "sku": "MULTIPRO XPRESS FDP65A.590SI",
+    "image": "/images/products/catalog-boulanger-multipro-xpress-fdp65a-590si.svg"
   },
   {
     "id": "catalog-boulanger-cook-expert-connect-chrome-18913",
@@ -436,9 +436,9 @@
     "price": 1399.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Cook Expert Connect Chrome 18913"
+    "sku": "Cook Expert Connect Chrome 18913",
+    "image": "/images/products/catalog-boulanger-cook-expert-connect-chrome-18913.svg"
   },
   {
     "id": "catalog-boulanger-multipro-onetouch-fdm73-850ss",
@@ -448,9 +448,9 @@
     "price": 199.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MultiPro OneTouch FDM73.850SS"
+    "sku": "MultiPro OneTouch FDM73.850SS",
+    "image": "/images/products/catalog-boulanger-multipro-onetouch-fdm73-850ss.svg"
   },
   {
     "id": "catalog-boulanger-18260f-mini-chrome-mat",
@@ -460,9 +460,9 @@
     "price": 229.91,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "18260F Mini Chrome Mat"
+    "sku": "18260F Mini Chrome Mat",
+    "image": "/images/products/catalog-boulanger-18260f-mini-chrome-mat.svg"
   },
   {
     "id": "catalog-boulanger-i-companion-touch-pro-xl-noir-hf93d810",
@@ -472,9 +472,9 @@
     "price": 999,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "I Companion Touch Pro XL Noir HF93D810"
+    "sku": "I Companion Touch Pro XL Noir HF93D810",
+    "image": "/images/products/catalog-boulanger-i-companion-touch-pro-xl-noir-hf93d810.svg"
   },
   {
     "id": "catalog-boulanger-cs-5200-xl-noir",
@@ -484,9 +484,9 @@
     "price": 499.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS 5200 XL Noir"
+    "sku": "CS 5200 XL Noir",
+    "image": "/images/products/catalog-boulanger-cs-5200-xl-noir.svg"
   },
   {
     "id": "catalog-boulanger-fp211110-masterchef-2000-blanc",
@@ -496,9 +496,9 @@
     "price": 57.22,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FP211110 Masterchef 2000 Blanc"
+    "sku": "FP211110 Masterchef 2000 Blanc",
+    "image": "/images/products/catalog-boulanger-fp211110-masterchef-2000-blanc.svg"
   },
   {
     "id": "catalog-boulanger-thermomix-tm31-reconditionne",
@@ -508,9 +508,9 @@
     "price": 525,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "THERMOMIX TM31 Reconditionné"
+    "sku": "THERMOMIX TM31 Reconditionné",
+    "image": "/images/products/catalog-boulanger-thermomix-tm31-reconditionne.svg"
   },
   {
     "id": "catalog-boulanger-i-companion-connect-hf941af0",
@@ -520,9 +520,9 @@
     "price": 465.5,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "I-Companion Connect HF941AF0"
+    "sku": "I-Companion Connect HF941AF0",
+    "image": "/images/products/catalog-boulanger-i-companion-connect-hf941af0.svg"
   },
   {
     "id": "catalog-boulanger-robicook-xl",
@@ -532,9 +532,9 @@
     "price": 349.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "ROBICOOK XL"
+    "sku": "ROBICOOK XL",
+    "image": "/images/products/catalog-boulanger-robicook-xl.svg"
   },
   {
     "id": "catalog-boulanger-companion-xl-hf80db10",
@@ -544,9 +544,9 @@
     "price": 595.47,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "companion XL HF80DB10"
+    "sku": "companion XL HF80DB10",
+    "image": "/images/products/catalog-boulanger-companion-xl-hf80db10.svg"
   },
   {
     "id": "catalog-boulanger-thermomix-friend-reconditionne",
@@ -556,9 +556,9 @@
     "price": 295,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "THERMOMIX FRIEND Reconditionné"
+    "sku": "THERMOMIX FRIEND Reconditionné",
+    "image": "/images/products/catalog-boulanger-thermomix-friend-reconditionne.svg"
   },
   {
     "id": "catalog-boulanger-fp825e10-double-force-1000w",
@@ -568,9 +568,9 @@
     "price": 181.2,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FP825E10 Double Force 1000W"
+    "sku": "FP825E10 Double Force 1000W",
+    "image": "/images/products/catalog-boulanger-fp825e10-double-force-1000w.svg"
   },
   {
     "id": "catalog-boulanger-cs-3200-xl-chrome-mat-18371f",
@@ -580,9 +580,9 @@
     "price": 329.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS 3200 XL Chrome Mat 18371F"
+    "sku": "CS 3200 XL Chrome Mat 18371F",
+    "image": "/images/products/catalog-boulanger-cs-3200-xl-chrome-mat-18371f.svg"
   },
   {
     "id": "catalog-boulanger-5kfp0921ebm-noir-mat",
@@ -592,9 +592,9 @@
     "price": 204.22,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "5KFP0921EBM noir mat"
+    "sku": "5KFP0921EBM noir mat",
+    "image": "/images/products/catalog-boulanger-5kfp0921ebm-noir-mat.svg"
   },
   {
     "id": "catalog-boulanger-minicook",
@@ -604,9 +604,9 @@
     "price": 180.77,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MINICOOK"
+    "sku": "MINICOOK",
+    "image": "/images/products/catalog-boulanger-minicook.svg"
   },
   {
     "id": "catalog-boulanger-km-3892",
@@ -616,9 +616,9 @@
     "price": 95.06,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "KM 3892"
+    "sku": "KM 3892",
+    "image": "/images/products/catalog-boulanger-km-3892.svg"
   },
   {
     "id": "catalog-boulanger-marcia-touch-recipient-a-lait-1-2-l-inox",
@@ -628,9 +628,9 @@
     "price": 35.98,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Marcia Touch récipient à lait 1,2 L Inox"
+    "sku": "Marcia Touch récipient à lait 1,2 L Inox",
+    "image": "/images/products/catalog-boulanger-marcia-touch-recipient-a-lait-1-2-l-inox.svg"
   },
   {
     "id": "catalog-boulanger-robot-de-cuisine-multifonction-dop250n",
@@ -640,9 +640,9 @@
     "price": 72.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Robot de cuisine multifonction DOP250N"
+    "sku": "Robot de cuisine multifonction DOP250N",
+    "image": "/images/products/catalog-boulanger-robot-de-cuisine-multifonction-dop250n.svg"
   },
   {
     "id": "catalog-boulanger-gsx10-extracteur-de-jus",
@@ -652,9 +652,9 @@
     "price": 79.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "GSX10 Extracteur de jus"
+    "sku": "GSX10 Extracteur de jus",
+    "image": "/images/products/catalog-boulanger-gsx10-extracteur-de-jus.svg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp22-130gy",
@@ -664,9 +664,9 @@
     "price": 88.28,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Multipro Go FDP22.130GY"
+    "sku": "Multipro Go FDP22.130GY",
+    "image": "/images/products/catalog-boulanger-multipro-go-fdp22-130gy.svg"
   },
   {
     "id": "catalog-boulanger-fdm301ss",
@@ -676,9 +676,9 @@
     "price": 94.17,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FDM301SS"
+    "sku": "FDM301SS",
+    "image": "/images/products/catalog-boulanger-fdm301ss.svg"
   },
   {
     "id": "catalog-boulanger-mcm3201b",
@@ -688,9 +688,9 @@
     "price": 100.06,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MCM3201B"
+    "sku": "MCM3201B",
+    "image": "/images/products/catalog-boulanger-mcm3201b.svg"
   },
   {
     "id": "catalog-boulanger-robimix-rouge",
@@ -700,9 +700,9 @@
     "price": 119.57,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "robimix rouge"
+    "sku": "robimix rouge",
+    "image": "/images/products/catalog-boulanger-robimix-rouge.svg"
   },
   {
     "id": "catalog-boulanger-robimix-silver",
@@ -712,9 +712,9 @@
     "price": 119.57,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "robimix silver"
+    "sku": "robimix silver",
+    "image": "/images/products/catalog-boulanger-robimix-silver.svg"
   },
   {
     "id": "catalog-boulanger-velaire-robot-multifonction-1200w-noir",
@@ -724,9 +724,9 @@
     "price": 127.98,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Velaire Robot multifonction 1200W Noir"
+    "sku": "Velaire Robot multifonction 1200W Noir",
+    "image": "/images/products/catalog-boulanger-velaire-robot-multifonction-1200w-noir.svg"
   },
   {
     "id": "catalog-boulanger-verosteel-robot-multifonction-1200w-noir",
@@ -736,9 +736,9 @@
     "price": 129.97,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Verosteel Robot multifonction 1200W Noir"
+    "sku": "Verosteel Robot multifonction 1200W Noir",
+    "image": "/images/products/catalog-boulanger-verosteel-robot-multifonction-1200w-noir.svg"
   },
   {
     "id": "catalog-boulanger-luca-1000w-3l-rouge",
@@ -748,9 +748,9 @@
     "price": 129.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Luca 1000W 3L Rouge"
+    "sku": "Luca 1000W 3L Rouge",
+    "image": "/images/products/catalog-boulanger-luca-1000w-3l-rouge.svg"
   },
   {
     "id": "catalog-boulanger-verosteel-robot-multifonction-1200w-inox",
@@ -760,9 +760,9 @@
     "price": 136.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Verosteel Robot multifonction 1200W Inox"
+    "sku": "Verosteel Robot multifonction 1200W Inox",
+    "image": "/images/products/catalog-boulanger-verosteel-robot-multifonction-1200w-inox.svg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp22-140gy",
@@ -772,9 +772,9 @@
     "price": 143.63,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Multipro Go FDP22.140GY"
+    "sku": "Multipro Go FDP22.140GY",
+    "image": "/images/products/catalog-boulanger-multipro-go-fdp22-140gy.svg"
   },
   {
     "id": "catalog-boulanger-luca-1000w-3l-noir",
@@ -784,9 +784,9 @@
     "price": 145.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Luca 1000W 3L Noir"
+    "sku": "Luca 1000W 3L Noir",
+    "image": "/images/products/catalog-boulanger-luca-1000w-3l-noir.svg"
   },
   {
     "id": "catalog-boulanger-fp544110-double-force-compact-blanc-silv",
@@ -796,9 +796,9 @@
     "price": 148.08,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FP544110 Double Force Compact blanc/silv"
+    "sku": "FP544110 Double Force Compact blanc/silv",
+    "image": "/images/products/catalog-boulanger-fp544110-double-force-compact-blanc-silv.svg"
   },
   {
     "id": "catalog-boulanger-lucia-2000w-5l-creme",
@@ -808,9 +808,9 @@
     "price": 159.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Lucia 2000W 5L Crème"
+    "sku": "Lucia 2000W 5L Crème",
+    "image": "/images/products/catalog-boulanger-lucia-2000w-5l-creme.svg"
   },
   {
     "id": "catalog-boulanger-lucia-2000w-5l-blanc",
@@ -820,9 +820,9 @@
     "price": 167.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Lucia 2000W 5L Blanc"
+    "sku": "Lucia 2000W 5L Blanc",
+    "image": "/images/products/catalog-boulanger-lucia-2000w-5l-blanc.svg"
   },
   {
     "id": "catalog-boulanger-tk2-lucia-rossa",
@@ -832,9 +832,9 @@
     "price": 177.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "TK2-LUCIA ROSSA"
+    "sku": "TK2-LUCIA ROSSA",
+    "image": "/images/products/catalog-boulanger-tk2-lucia-rossa.svg"
   },
   {
     "id": "catalog-boulanger-lucia-2000w-5l-gris",
@@ -844,9 +844,9 @@
     "price": 179.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Lucia 2000W 5L Gris"
+    "sku": "Lucia 2000W 5L Gris",
+    "image": "/images/products/catalog-boulanger-lucia-2000w-5l-gris.svg"
   },
   {
     "id": "catalog-boulanger-lucia-elegance-1300w-rouge",
@@ -856,9 +856,9 @@
     "price": 180.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Lucia Elegance 1300W Rouge"
+    "sku": "Lucia Elegance 1300W Rouge",
+    "image": "/images/products/catalog-boulanger-lucia-elegance-1300w-rouge.svg"
   },
   {
     "id": "catalog-boulanger-fp821811-double-force-noir-8-accessoires",
@@ -868,9 +868,9 @@
     "price": 182.24,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FP821811 Double Force Noir+8 accessoires"
+    "sku": "FP821811 Double Force Noir+8 accessoires",
+    "image": "/images/products/catalog-boulanger-fp821811-double-force-noir-8-accessoires.svg"
   },
   {
     "id": "catalog-boulanger-lucia-elegance-1300w-noir",
@@ -880,9 +880,9 @@
     "price": 186.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Lucia Elegance 1300W Noir"
+    "sku": "Lucia Elegance 1300W Noir",
+    "image": "/images/products/catalog-boulanger-lucia-elegance-1300w-noir.svg"
   },
   {
     "id": "catalog-boulanger-mc812w620",
@@ -892,9 +892,9 @@
     "price": 203.18,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MC812W620"
+    "sku": "MC812W620",
+    "image": "/images/products/catalog-boulanger-mc812w620.svg"
   },
   {
     "id": "catalog-boulanger-fdm316ss-multipro-compact",
@@ -904,9 +904,9 @@
     "price": 208.81,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FDM316SS Multipro Compact+"
+    "sku": "FDM316SS Multipro Compact+",
+    "image": "/images/products/catalog-boulanger-fdm316ss-multipro-compact.svg"
   },
   {
     "id": "catalog-boulanger-18252f-mini-plus-noir",
@@ -916,9 +916,9 @@
     "price": 278.78,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "18252F MINI PLUS NOIR"
+    "sku": "18252F MINI PLUS NOIR",
+    "image": "/images/products/catalog-boulanger-18252f-mini-plus-noir.svg"
   },
   {
     "id": "catalog-boulanger-5kfp0921eob-noir-onyx",
@@ -928,9 +928,9 @@
     "price": 229.47,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "5KFP0921EOB noir onyx"
+    "sku": "5KFP0921EOB noir onyx",
+    "image": "/images/products/catalog-boulanger-5kfp0921eob-noir-onyx.svg"
   },
   {
     "id": "catalog-boulanger-cs-3200-xl-blanc-18370f",
@@ -940,9 +940,9 @@
     "price": 299.9,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS 3200 XL Blanc 18370F"
+    "sku": "CS 3200 XL Blanc 18370F",
+    "image": "/images/products/catalog-boulanger-cs-3200-xl-blanc-18370f.svg"
   },
   {
     "id": "catalog-boulanger-18256f-mini-plus-vert-goyave",
@@ -952,9 +952,9 @@
     "price": 239.72,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "18256F Mini Plus Vert Goyave"
+    "sku": "18256F Mini Plus Vert Goyave",
+    "image": "/images/products/catalog-boulanger-18256f-mini-plus-vert-goyave.svg"
   },
   {
     "id": "catalog-boulanger-hk8-gris",
@@ -964,9 +964,9 @@
     "price": 249.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "HK8 Gris"
+    "sku": "HK8 Gris",
+    "image": "/images/products/catalog-boulanger-hk8-gris.svg"
   },
   {
     "id": "catalog-boulanger-fdp65-820si-multipro-express",
@@ -976,9 +976,9 @@
     "price": 251.27,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FDP65.820SI Multipro Express"
+    "sku": "FDP65.820SI Multipro Express",
+    "image": "/images/products/catalog-boulanger-fdp65-820si-multipro-express.svg"
   },
   {
     "id": "catalog-boulanger-marcia-touch-machine-lait-vegetal-blanc",
@@ -988,9 +988,9 @@
     "price": 256.98,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Marcia Touch Machine lait végétal Blanc"
+    "sku": "Marcia Touch Machine lait végétal Blanc",
+    "image": "/images/products/catalog-boulanger-marcia-touch-machine-lait-vegetal-blanc.svg"
   },
   {
     "id": "catalog-boulanger-multipro-compact-fdm307ss",
@@ -1000,9 +1000,9 @@
     "price": 271.25,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Multipro compact FDM307SS"
+    "sku": "Multipro compact FDM307SS",
+    "image": "/images/products/catalog-boulanger-multipro-compact-fdm307ss.svg"
   },
   {
     "id": "catalog-boulanger-robot-thermo-pro",
@@ -1012,9 +1012,9 @@
     "price": 279.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Robot THERMO PRO"
+    "sku": "Robot THERMO PRO",
+    "image": "/images/products/catalog-boulanger-robot-thermo-pro.svg"
   },
   {
     "id": "catalog-boulanger-robicook",
@@ -1024,9 +1024,9 @@
     "price": 279.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "ROBICOOK"
+    "sku": "ROBICOOK",
+    "image": "/images/products/catalog-boulanger-robicook.svg"
   },
   {
     "id": "catalog-boulanger-thermomix-tm21-reconditionne",
@@ -1036,9 +1036,9 @@
     "price": 289,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "THERMOMIX TM21 Reconditionné"
+    "sku": "THERMOMIX TM21 Reconditionné",
+    "image": "/images/products/catalog-boulanger-thermomix-tm21-reconditionne.svg"
   },
   {
     "id": "catalog-boulanger-mum54251",
@@ -1048,9 +1048,9 @@
     "price": 324.5,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MUM54251"
+    "sku": "MUM54251",
+    "image": "/images/products/catalog-boulanger-mum54251.svg"
   },
   {
     "id": "catalog-boulanger-cs4200-xl-chrome-mat-18471f",
@@ -1060,9 +1060,9 @@
     "price": 449.9,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS4200 XL Chrome Mat 18471F"
+    "sku": "CS4200 XL Chrome Mat 18471F",
+    "image": "/images/products/catalog-boulanger-cs4200-xl-chrome-mat-18471f.svg"
   },
   {
     "id": "catalog-boulanger-robot-cuiseur-xl",
@@ -1072,9 +1072,9 @@
     "price": 360.39,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "ROBOT CUISEUR XL"
+    "sku": "ROBOT CUISEUR XL",
+    "image": "/images/products/catalog-boulanger-robot-cuiseur-xl.svg"
   },
   {
     "id": "catalog-boulanger-cs-5200-xl-premium-blanc",
@@ -1084,9 +1084,9 @@
     "price": 599.89,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS 5200 XL Premium Blanc"
+    "sku": "CS 5200 XL Premium Blanc",
+    "image": "/images/products/catalog-boulanger-cs-5200-xl-premium-blanc.svg"
   },
   {
     "id": "catalog-boulanger-mambo-touch-avec-pichet-havana-noir",
@@ -1096,9 +1096,9 @@
     "price": 658.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Mambo Touch avec pichet Havana noir"
+    "sku": "Mambo Touch avec pichet Havana noir",
+    "image": "/images/products/catalog-boulanger-mambo-touch-avec-pichet-havana-noir.svg"
   },
   {
     "id": "catalog-boulanger-clickchef-noir-hf456810-cuiseur-vapeur",
@@ -1108,9 +1108,9 @@
     "price": 506.48,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Clickchef noir HF456810 + cuiseur vapeur"
+    "sku": "Clickchef noir HF456810 + cuiseur vapeur",
+    "image": "/images/products/catalog-boulanger-clickchef-noir-hf456810-cuiseur-vapeur.svg"
   },
   {
     "id": "catalog-boulanger-cs-5200-xl-chrome-mat-18591f",
@@ -1120,9 +1120,9 @@
     "price": 549.9,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CS 5200 XL CHROME MAT 18591F"
+    "sku": "CS 5200 XL CHROME MAT 18591F",
+    "image": "/images/products/catalog-boulanger-cs-5200-xl-chrome-mat-18591f.svg"
   },
   {
     "id": "catalog-boulanger-companion-xl-hf80cb10",
@@ -1132,9 +1132,9 @@
     "price": 626.54,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Companion XL HF80CB10"
+    "sku": "Companion XL HF80CB10",
+    "image": "/images/products/catalog-boulanger-companion-xl-hf80cb10.svg"
   },
   {
     "id": "catalog-boulanger-thermomix-tm6-reconditionne",
@@ -1144,9 +1144,9 @@
     "price": 1076,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "THERMOMIX TM6 Reconditionné"
+    "sku": "THERMOMIX TM6 Reconditionné",
+    "image": "/images/products/catalog-boulanger-thermomix-tm6-reconditionne.svg"
   },
   {
     "id": "catalog-boulanger-thermomix-tm6-140-anniv-black-diamond-reconditionne",
@@ -1156,9 +1156,9 @@
     "price": 1180,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "THERMOMIX TM6 140 Anniv. Black Diamond Reconditionné"
+    "sku": "THERMOMIX TM6 140 Anniv. Black Diamond Reconditionné",
+    "image": "/images/products/catalog-boulanger-thermomix-tm6-140-anniv-black-diamond-reconditionne.svg"
   },
   {
     "id": "catalog-boulanger-cook-expert-rouge-18904",
@@ -1168,9 +1168,9 @@
     "price": 1300,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Cook Expert Rouge 18904"
+    "sku": "Cook Expert Rouge 18904",
+    "image": "/images/products/catalog-boulanger-cook-expert-rouge-18904.svg"
   },
   {
     "id": "catalog-boulanger-connect-i-companion-xl-rose-hf90e700",
@@ -1180,9 +1180,9 @@
     "price": 1307.37,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "connect I-Companion XL Rose HF90E700"
+    "sku": "connect I-Companion XL Rose HF90E700",
+    "image": "/images/products/catalog-boulanger-connect-i-companion-xl-rose-hf90e700.svg"
   },
   {
     "id": "catalog-boulanger-5kfp0921eer-rouge-empire",
@@ -1192,9 +1192,9 @@
     "price": 229.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "5KFP0921EER Rouge Empire"
+    "sku": "5KFP0921EER Rouge Empire",
+    "image": "/images/products/catalog-boulanger-5kfp0921eer-rouge-empire.svg"
   },
   {
     "id": "catalog-boulanger-companion-pro-cuiseur-vapeur-yy5286fg",
@@ -1204,9 +1204,9 @@
     "price": 799.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "companion pro + cuiseur vapeur YY5286FG"
+    "sku": "companion pro + cuiseur vapeur YY5286FG",
+    "image": "/images/products/catalog-boulanger-companion-pro-cuiseur-vapeur-yy5286fg.svg"
   },
   {
     "id": "catalog-boulanger-doubleforce-fp8318f0",
@@ -1216,9 +1216,9 @@
     "price": 159.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "DoubleForce FP8318F0"
+    "sku": "DoubleForce FP8318F0",
+    "image": "/images/products/catalog-boulanger-doubleforce-fp8318f0.svg"
   },
   {
     "id": "catalog-boulanger-5kfp0719ebm-noir-mat",
@@ -1228,9 +1228,9 @@
     "price": 89.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "5KFP0719EBM NOIR MAT"
+    "sku": "5KFP0719EBM NOIR MAT",
+    "image": "/images/products/catalog-boulanger-5kfp0719ebm-noir-mat.svg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp23-140rd",
@@ -1240,9 +1240,9 @@
     "price": 74.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MULTIPRO GO FDP23.140RD"
+    "sku": "MULTIPRO GO FDP23.140RD",
+    "image": "/images/products/catalog-boulanger-multipro-go-fdp23-140rd.svg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp23-380gy",
@@ -1252,9 +1252,9 @@
     "price": 99.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MULTIPRO GO FDP23.380GY"
+    "sku": "MULTIPRO GO FDP23.380GY",
+    "image": "/images/products/catalog-boulanger-multipro-go-fdp23-380gy.svg"
   },
   {
     "id": "catalog-boulanger-mc812s820",
@@ -1264,9 +1264,9 @@
     "price": 143.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MC812S820"
+    "sku": "MC812S820",
+    "image": "/images/products/catalog-boulanger-mc812s820.svg"
   },
   {
     "id": "catalog-boulanger-18261f-mini-plus-chrome-brillant",
@@ -1276,9 +1276,9 @@
     "price": 219.1,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "18261F Mini Plus Chrome Brillant"
+    "sku": "18261F Mini Plus Chrome Brillant",
+    "image": "/images/products/catalog-boulanger-18261f-mini-plus-chrome-brillant.svg"
   },
   {
     "id": "catalog-boulanger-foodi-3-en-1-bn800eu",
@@ -1288,9 +1288,9 @@
     "price": 199.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "Foodi 3-en-1 BN800EU"
+    "sku": "Foodi 3-en-1 BN800EU",
+    "image": "/images/products/catalog-boulanger-foodi-3-en-1-bn800eu.svg"
   },
   {
     "id": "catalog-boulanger-i-companion-touch-xl-hf938e00",
@@ -1300,9 +1300,9 @@
     "price": 1199.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "I Companion Touch XL HF938E00"
+    "sku": "I Companion Touch XL HF938E00",
+    "image": "/images/products/catalog-boulanger-i-companion-touch-xl-hf938e00.svg"
   },
   {
     "id": "catalog-sharkninja-as104eubr",
@@ -1312,9 +1312,9 @@
     "price": 299.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "AS104EUBR"
+    "sku": "AS104EUBR",
+    "image": "/images/products/catalog-sharkninja-as104eubr.svg"
   },
   {
     "id": "catalog-sharkninja-fh320eupl",
@@ -1324,9 +1324,9 @@
     "price": 349.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FH320EUPL"
+    "sku": "FH320EUPL",
+    "image": "/images/products/catalog-sharkninja-fh320eupl.svg"
   },
   {
     "id": "catalog-sharkninja-nc601eu",
@@ -1336,9 +1336,9 @@
     "price": 269.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "NC601EU"
+    "sku": "NC601EU",
+    "image": "/images/products/catalog-sharkninja-nc601eu.svg"
   },
   {
     "id": "catalog-sharkninja-sl451eucyd",
@@ -1348,9 +1348,9 @@
     "price": 289.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "SL451EUCYD"
+    "sku": "SL451EUCYD",
+    "image": "/images/products/catalog-sharkninja-sl451eucyd.svg"
   },
   {
     "id": "catalog-sharkninja-fw31db35byo",
@@ -1360,9 +1360,9 @@
     "price": 469.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FW31DB35BYO"
+    "sku": "FW31DB35BYO",
+    "image": "/images/products/catalog-sharkninja-fw31db35byo.svg"
   },
   {
     "id": "catalog-sharkninja-fs301eu",
@@ -1372,9 +1372,9 @@
     "price": 299.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FS301EU"
+    "sku": "FS301EU",
+    "image": "/images/products/catalog-sharkninja-fs301eu.svg"
   },
   {
     "id": "catalog-sharkninja-hp072eupl",
@@ -1384,9 +1384,9 @@
     "price": 169.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "HP072EUPL"
+    "sku": "HP072EUPL",
+    "image": "/images/products/catalog-sharkninja-hp072eupl.svg"
   },
   {
     "id": "catalog-sharkninja-af200eu",
@@ -1396,9 +1396,9 @@
     "price": 179.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "AF200EU"
+    "sku": "AF200EU",
+    "image": "/images/products/catalog-sharkninja-af200eu.svg"
   },
   {
     "id": "catalog-sharkninja-af500eucyd",
@@ -1408,9 +1408,9 @@
     "price": 269.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "AF500EUCYD"
+    "sku": "AF500EUCYD",
+    "image": "/images/products/catalog-sharkninja-af500eucyd.svg"
   },
   {
     "id": "catalog-sharkninja-sfp700eu",
@@ -1420,9 +1420,9 @@
     "price": 279.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "SFP700EU"
+    "sku": "SFP700EU",
+    "image": "/images/products/catalog-sharkninja-sfp700eu.svg"
   },
   {
     "id": "catalog-sharkninja-fw31fh32bl",
@@ -1432,9 +1432,9 @@
     "price": 669.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FW31FH32BL"
+    "sku": "FW31FH32BL",
+    "image": "/images/products/catalog-sharkninja-fw31fh32bl.svg"
   },
   {
     "id": "catalog-sharkninja-nc502eu",
@@ -1444,9 +1444,9 @@
     "price": 269.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "NC502EU"
+    "sku": "NC502EU",
+    "image": "/images/products/catalog-sharkninja-nc502eu.svg"
   },
   {
     "id": "catalog-sharkninja-fh320eupk",
@@ -1456,9 +1456,9 @@
     "price": 349.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FH320EUPK"
+    "sku": "FH320EUPK",
+    "image": "/images/products/catalog-sharkninja-fh320eupk.svg"
   },
   {
     "id": "catalog-sharkninja-fh320eu",
@@ -1468,9 +1468,9 @@
     "price": 349.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FH320EU"
+    "sku": "FH320EU",
+    "image": "/images/products/catalog-sharkninja-fh320eu.svg"
   },
   {
     "id": "catalog-sharkninja-jc152eu",
@@ -1480,9 +1480,9 @@
     "price": 169.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "JC152EU"
+    "sku": "JC152EU",
+    "image": "/images/products/catalog-sharkninja-jc152eu.svg"
   },
   {
     "id": "catalog-sharkninja-og901eu",
@@ -1492,9 +1492,9 @@
     "price": 449.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "OG901EU"
+    "sku": "OG901EU",
+    "image": "/images/products/catalog-sharkninja-og901eu.svg"
   },
   {
     "id": "catalog-sharkninja-af550eu",
@@ -1504,9 +1504,9 @@
     "price": 229.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "AF550EU"
+    "sku": "AF550EU",
+    "image": "/images/products/catalog-sharkninja-af550eu.svg"
   },
   {
     "id": "catalog-sharkninja-px200eut",
@@ -1516,9 +1516,9 @@
     "price": 179.99,
     "category": "nettoyage",
     "label": "Nettoyage",
-    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "PX200EUT"
+    "sku": "PX200EUT",
+    "image": "/images/products/catalog-sharkninja-px200eut.svg"
   },
   {
     "id": "catalog-sharkninja-ht401eubl1",
@@ -1528,9 +1528,9 @@
     "price": 249.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "HT401EUBL1"
+    "sku": "HT401EUBL1",
+    "image": "/images/products/catalog-sharkninja-ht401eubl1.svg"
   },
   {
     "id": "catalog-sharkninja-wd210sol",
@@ -1540,9 +1540,9 @@
     "price": 309.99,
     "category": "nettoyage",
     "label": "Nettoyage",
-    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "WD210SOL"
+    "sku": "WD210SOL",
+    "image": "/images/products/catalog-sharkninja-wd210sol.svg"
   },
   {
     "id": "catalog-sharkninja-af170eu",
@@ -1552,9 +1552,9 @@
     "price": 129.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "AF170EU"
+    "sku": "AF170EU",
+    "image": "/images/products/catalog-sharkninja-af170eu.svg"
   },
   {
     "id": "catalog-sharkninja-fn202eu",
@@ -1564,9 +1564,9 @@
     "price": 189.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FN202EU"
+    "sku": "FN202EU",
+    "image": "/images/products/catalog-sharkninja-fn202eu.svg"
   },
   {
     "id": "catalog-sharkninja-hp072euwh",
@@ -1576,9 +1576,9 @@
     "price": 169.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "HP072EUWH"
+    "sku": "HP072EUWH",
+    "image": "/images/products/catalog-sharkninja-hp072euwh.svg"
   },
   {
     "id": "catalog-sharkninja-fs605eubr",
@@ -1588,9 +1588,9 @@
     "price": 349.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FS605EUBR"
+    "sku": "FS605EUBR",
+    "image": "/images/products/catalog-sharkninja-fs605eubr.svg"
   },
   {
     "id": "catalog-sharkninja-dz400eucyd",
@@ -1600,9 +1600,9 @@
     "price": 229.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "DZ400EUCYD"
+    "sku": "DZ400EUCYD",
+    "image": "/images/products/catalog-sharkninja-dz400eucyd.svg"
   },
   {
     "id": "catalog-sharkninja-lb201eubk",
@@ -1612,9 +1612,9 @@
     "price": 169.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "LB201EUBK"
+    "sku": "LB201EUBK",
+    "image": "/images/products/catalog-sharkninja-lb201eubk.svg"
   },
   {
     "id": "catalog-sharkninja-sl451eu",
@@ -1624,9 +1624,9 @@
     "price": 289.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "SL451EU"
+    "sku": "SL451EU",
+    "image": "/images/products/catalog-sharkninja-sl451eu.svg"
   },
   {
     "id": "catalog-sharkninja-bc251eugy",
@@ -1636,9 +1636,9 @@
     "price": 99.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "BC251EUGY"
+    "sku": "BC251EUGY",
+    "image": "/images/products/catalog-sharkninja-bc251eugy.svg"
   },
   {
     "id": "catalog-sharkninja-og701eu",
@@ -1648,9 +1648,9 @@
     "price": 349.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "OG701EU"
+    "sku": "OG701EU",
+    "image": "/images/products/catalog-sharkninja-og701eu.svg"
   },
   {
     "id": "catalog-sharkninja-sfp700cas",
@@ -1660,9 +1660,9 @@
     "price": 319.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "SFP700CAS"
+    "sku": "SFP700CAS",
+    "image": "/images/products/catalog-sharkninja-sfp700cas.svg"
   },
   {
     "id": "catalog-sharkninja-hp072eugn",
@@ -1672,9 +1672,9 @@
     "price": 169.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "HP072EUGN"
+    "sku": "HP072EUGN",
+    "image": "/images/products/catalog-sharkninja-hp072eugn.svg"
   },
   {
     "id": "catalog-sharkninja-db351xskdbyo",
@@ -1684,9 +1684,9 @@
     "price": 144.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "DB351XSKDBYO"
+    "sku": "DB351XSKDBYO",
+    "image": "/images/products/catalog-sharkninja-db351xskdbyo.svg"
   },
   {
     "id": "catalog-sharkninja-ch950eut",
@@ -1696,9 +1696,9 @@
     "price": 79.99,
     "category": "nettoyage",
     "label": "Nettoyage",
-    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CH950EUT"
+    "sku": "CH950EUT",
+    "image": "/images/products/catalog-sharkninja-ch950eut.svg"
   },
   {
     "id": "catalog-sharkninja-cw95005eui",
@@ -1708,9 +1708,9 @@
     "price": 249.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CW95005EUI"
+    "sku": "CW95005EUI",
+    "image": "/images/products/catalog-sharkninja-cw95005eui.svg"
   },
   {
     "id": "catalog-sharkninja-mo201eu",
@@ -1720,9 +1720,9 @@
     "price": 349.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MO201EU"
+    "sku": "MO201EU",
+    "image": "/images/products/catalog-sharkninja-mo201eu.svg"
   },
   {
     "id": "catalog-sharkninja-og850eu",
@@ -1732,9 +1732,9 @@
     "price": 399.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "OG850EU"
+    "sku": "OG850EU",
+    "image": "/images/products/catalog-sharkninja-og850eu.svg"
   },
   {
     "id": "catalog-sharkninja-lb201eubl1",
@@ -1744,9 +1744,9 @@
     "price": 169.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "LB201EUBL1"
+    "sku": "LB201EUBL1",
+    "image": "/images/products/catalog-sharkninja-lb201eubl1.svg"
   },
   {
     "id": "catalog-sharkninja-fs605eubl",
@@ -1756,9 +1756,9 @@
     "price": 349.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FS605EUBL"
+    "sku": "FS605EUBL",
+    "image": "/images/products/catalog-sharkninja-fs605eubl.svg"
   },
   {
     "id": "catalog-sharkninja-fs605euor",
@@ -1768,9 +1768,9 @@
     "price": 349.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FS605EUOR"
+    "sku": "FS605EUOR",
+    "image": "/images/products/catalog-sharkninja-fs605euor.svg"
   },
   {
     "id": "catalog-sharkninja-bc251eusl",
@@ -1780,9 +1780,9 @@
     "price": 99.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "BC251EUSL"
+    "sku": "BC251EUSL",
+    "image": "/images/products/catalog-sharkninja-bc251eusl.svg"
   },
   {
     "id": "catalog-sharkninja-fs601eupk1",
@@ -1792,9 +1792,9 @@
     "price": 329.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FS601EUPK1"
+    "sku": "FS601EUPK1",
+    "image": "/images/products/catalog-sharkninja-fs601eupk1.svg"
   },
   {
     "id": "catalog-sharkninja-fs605eugn2",
@@ -1804,9 +1804,9 @@
     "price": 349.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FS605EUGN2"
+    "sku": "FS605EUGN2",
+    "image": "/images/products/catalog-sharkninja-fs605eugn2.svg"
   },
   {
     "id": "catalog-sharkninja-hp072eupk",
@@ -1816,9 +1816,9 @@
     "price": 169.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "HP072EUPK"
+    "sku": "HP072EUPK",
+    "image": "/images/products/catalog-sharkninja-hp072eupk.svg"
   },
   {
     "id": "catalog-sharkninja-vm200eu",
@@ -1828,9 +1828,9 @@
     "price": 119.99,
     "category": "nettoyage",
     "label": "Nettoyage",
-    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "VM200EU"
+    "sku": "VM200EU",
+    "image": "/images/products/catalog-sharkninja-vm200eu.svg"
   },
   {
     "id": "catalog-sharkninja-bc251eunv",
@@ -1840,9 +1840,9 @@
     "price": 99.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "BC251EUNV"
+    "sku": "BC251EUNV",
+    "image": "/images/products/catalog-sharkninja-bc251eunv.svg"
   },
   {
     "id": "catalog-sharkninja-hp072eu",
@@ -1852,9 +1852,9 @@
     "price": 169.99,
     "category": "maison",
     "label": "Maison",
-    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "HP072EU"
+    "sku": "HP072EU",
+    "image": "/images/products/catalog-sharkninja-hp072eu.svg"
   },
   {
     "id": "catalog-sharkninja-nc300pot4",
@@ -1864,9 +1864,9 @@
     "price": 249.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "NC300POT4"
+    "sku": "NC300POT4",
+    "image": "/images/products/catalog-sharkninja-nc300pot4.svg"
   },
   {
     "id": "catalog-sharkninja-cw90928eui",
@@ -1876,9 +1876,9 @@
     "price": 79.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CW90928EUI"
+    "sku": "CW90928EUI",
+    "image": "/images/products/catalog-sharkninja-cw90928eui.svg"
   },
   {
     "id": "catalog-sharkninja-mo201lot",
@@ -1888,9 +1888,9 @@
     "price": 499.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "MO201LOT"
+    "sku": "MO201LOT",
+    "image": "/images/products/catalog-sharkninja-mo201lot.svg"
   },
   {
     "id": "catalog-sharkninja-bc251duobyo",
@@ -1900,9 +1900,9 @@
     "price": 189.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "BC251DUOBYO"
+    "sku": "BC251DUOBYO",
+    "image": "/images/products/catalog-sharkninja-bc251duobyo.svg"
   },
   {
     "id": "catalog-sharkninja-nc601eupu",
@@ -1912,9 +1912,9 @@
     "price": 269.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "NC601EUPU"
+    "sku": "NC601EUPU",
+    "image": "/images/products/catalog-sharkninja-nc601eupu.svg"
   },
   {
     "id": "catalog-sharkninja-fs601eubr",
@@ -1924,9 +1924,9 @@
     "price": 329.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FS601EUBR"
+    "sku": "FS601EUBR",
+    "image": "/images/products/catalog-sharkninja-fs601eubr.svg"
   },
   {
     "id": "catalog-sharkninja-fs601eugn",
@@ -1936,9 +1936,9 @@
     "price": 329.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "FS601EUGN"
+    "sku": "FS601EUGN",
+    "image": "/images/products/catalog-sharkninja-fs601eugn.svg"
   },
   {
     "id": "catalog-sharkninja-vm200eupl",
@@ -1948,9 +1948,9 @@
     "price": 119.99,
     "category": "nettoyage",
     "label": "Nettoyage",
-    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "VM200EUPL"
+    "sku": "VM200EUPL",
+    "image": "/images/products/catalog-sharkninja-vm200eupl.svg"
   },
   {
     "id": "catalog-sharkninja-cw90422eui",
@@ -1960,9 +1960,9 @@
     "price": 89.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "CW90422EUI"
+    "sku": "CW90422EUI",
+    "image": "/images/products/catalog-sharkninja-cw90422eui.svg"
   },
   {
     "id": "catalog-sharkninja-bc251gy2",
@@ -1972,9 +1972,9 @@
     "price": 149.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "BC251GY2"
+    "sku": "BC251GY2",
+    "image": "/images/products/catalog-sharkninja-bc251gy2.svg"
   },
   {
     "id": "catalog-moulinex-7211004989",
@@ -1984,9 +1984,9 @@
     "price": 399.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211004989"
+    "sku": "7211004989",
+    "image": "/images/products/catalog-moulinex-7211004989.svg"
   },
   {
     "id": "catalog-moulinex-7211419139",
@@ -1996,9 +1996,9 @@
     "price": 219.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211419139"
+    "sku": "7211419139",
+    "image": "/images/products/catalog-moulinex-7211419139.svg"
   },
   {
     "id": "catalog-moulinex-7211005765",
@@ -2008,9 +2008,9 @@
     "price": 249.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211005765"
+    "sku": "7211005765",
+    "image": "/images/products/catalog-moulinex-7211005765.svg"
   },
   {
     "id": "catalog-moulinex-8010001215",
@@ -2020,9 +2020,9 @@
     "price": 599.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "8010001215"
+    "sku": "8010001215",
+    "image": "/images/products/catalog-moulinex-8010001215.svg"
   },
   {
     "id": "catalog-moulinex-8010001492",
@@ -2032,9 +2032,9 @@
     "price": 1299.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "8010001492"
+    "sku": "8010001492",
+    "image": "/images/products/catalog-moulinex-8010001492.svg"
   },
   {
     "id": "catalog-moulinex-7211420173",
@@ -2044,9 +2044,9 @@
     "price": 109.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211420173"
+    "sku": "7211420173",
+    "image": "/images/products/catalog-moulinex-7211420173.svg"
   },
   {
     "id": "catalog-moulinex-1510002932",
@@ -2056,9 +2056,9 @@
     "price": 149.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "1510002932"
+    "sku": "1510002932",
+    "image": "/images/products/catalog-moulinex-1510002932.svg"
   },
   {
     "id": "catalog-moulinex-1510003206",
@@ -2068,9 +2068,9 @@
     "price": 149.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "1510003206"
+    "sku": "1510003206",
+    "image": "/images/products/catalog-moulinex-1510003206.svg"
   },
   {
     "id": "catalog-moulinex-7211004943",
@@ -2080,9 +2080,9 @@
     "price": 44.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211004943"
+    "sku": "7211004943",
+    "image": "/images/products/catalog-moulinex-7211004943.svg"
   },
   {
     "id": "catalog-moulinex-8010001564",
@@ -2092,9 +2092,9 @@
     "price": 79.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "8010001564"
+    "sku": "8010001564",
+    "image": "/images/products/catalog-moulinex-8010001564.svg"
   },
   {
     "id": "catalog-moulinex-7211419846",
@@ -2104,9 +2104,9 @@
     "price": 89.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211419846"
+    "sku": "7211419846",
+    "image": "/images/products/catalog-moulinex-7211419846.svg"
   },
   {
     "id": "catalog-moulinex-7211002904",
@@ -2116,9 +2116,9 @@
     "price": 99.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211002904"
+    "sku": "7211002904",
+    "image": "/images/products/catalog-moulinex-7211002904.svg"
   },
   {
     "id": "catalog-moulinex-1510001602",
@@ -2128,9 +2128,9 @@
     "price": 249.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "1510001602"
+    "sku": "1510001602",
+    "image": "/images/products/catalog-moulinex-1510001602.svg"
   },
   {
     "id": "catalog-moulinex-7211420077",
@@ -2140,9 +2140,9 @@
     "price": 149.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211420077"
+    "sku": "7211420077",
+    "image": "/images/products/catalog-moulinex-7211420077.svg"
   },
   {
     "id": "catalog-moulinex-8010001445",
@@ -2152,9 +2152,9 @@
     "price": 229.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "8010001445"
+    "sku": "8010001445",
+    "image": "/images/products/catalog-moulinex-8010001445.svg"
   },
   {
     "id": "catalog-moulinex-7211420260",
@@ -2164,9 +2164,9 @@
     "price": 169.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211420260"
+    "sku": "7211420260",
+    "image": "/images/products/catalog-moulinex-7211420260.svg"
   },
   {
     "id": "catalog-moulinex-8010001274",
@@ -2176,9 +2176,9 @@
     "price": 139.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "8010001274"
+    "sku": "8010001274",
+    "image": "/images/products/catalog-moulinex-8010001274.svg"
   },
   {
     "id": "catalog-moulinex-1510002993",
@@ -2188,9 +2188,9 @@
     "price": 44.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "1510002993"
+    "sku": "1510002993",
+    "image": "/images/products/catalog-moulinex-1510002993.svg"
   },
   {
     "id": "catalog-moulinex-7211002781",
@@ -2200,9 +2200,9 @@
     "price": 69.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211002781"
+    "sku": "7211002781",
+    "image": "/images/products/catalog-moulinex-7211002781.svg"
   },
   {
     "id": "catalog-moulinex-7211419181",
@@ -2212,9 +2212,9 @@
     "price": 69.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211419181"
+    "sku": "7211419181",
+    "image": "/images/products/catalog-moulinex-7211419181.svg"
   },
   {
     "id": "catalog-moulinex-7211003349",
@@ -2224,9 +2224,9 @@
     "price": 36.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211003349"
+    "sku": "7211003349",
+    "image": "/images/products/catalog-moulinex-7211003349.svg"
   },
   {
     "id": "catalog-moulinex-7211003353",
@@ -2236,9 +2236,9 @@
     "price": 36.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211003353"
+    "sku": "7211003353",
+    "image": "/images/products/catalog-moulinex-7211003353.svg"
   },
   {
     "id": "catalog-moulinex-7211419056",
@@ -2248,9 +2248,9 @@
     "price": 44.99,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211419056"
+    "sku": "7211419056",
+    "image": "/images/products/catalog-moulinex-7211419056.svg"
   },
   {
     "id": "catalog-moulinex-7211419075",
@@ -2260,9 +2260,9 @@
     "price": 569.98,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211419075"
+    "sku": "7211419075",
+    "image": "/images/products/catalog-moulinex-7211419075.svg"
   },
   {
     "id": "catalog-moulinex-7211420258",
@@ -2272,9 +2272,9 @@
     "price": 289.98,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211420258"
+    "sku": "7211420258",
+    "image": "/images/products/catalog-moulinex-7211420258.svg"
   },
   {
     "id": "catalog-moulinex-7211004402",
@@ -2284,8 +2284,8 @@
     "price": 130.97,
     "category": "cuisine",
     "label": "Cuisine",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85",
     "popularity": 0,
-    "sku": "7211004402"
+    "sku": "7211004402",
+    "image": "/images/products/catalog-moulinex-7211004402.svg"
   }
 ]

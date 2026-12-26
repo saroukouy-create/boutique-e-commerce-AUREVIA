@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Cafetière filtre, Soleil, 15 tasses, Ivoire" data-product-id="catalog-moulinex-7211003353">
+  <rect width="480" height="360" rx="28" fill="#eef0e8"/>
+  <circle cx="260" cy="80" r="42" fill="#fff" opacity=".34"/>
+  <ellipse cx="240" cy="310" rx="142" ry="17" fill="#d0d5c6" opacity=".75"/>
+  <rect x="149" y="63" width="182" height="214" rx="21" fill="#fcfdf8" stroke="#d0d5c6" stroke-width="5"/>
+  <rect x="169" y="83" width="142" height="37" rx="11" fill="#303b32"/>
+  <circle cx="240" cy="101" r="7" fill="hsl(24, 42%, 48%)"/>
+  <path d="M181 137h118v119h-118z" fill="#eef0e8" stroke="#d0d5c6" stroke-width="4"/>
+  <path d="M187 211h106v38h-106z" fill="hsl(24, 42%, 48%)" opacity=".72"/>
+  <path d="M313 163h22v48c0 16-10 25-22 25" fill="none" stroke="#303b32" stroke-width="6"/>
+  <path d="M179 285h122" stroke="#303b32" stroke-width="8" stroke-linecap="round"/>
+</svg>

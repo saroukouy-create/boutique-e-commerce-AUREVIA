@@ -212,7 +212,12 @@ const iRobotProducts: Product[] = [
 
 // The build-time catalog exporter reads this exact list for server-side price checks.
 // oxlint-disable-next-line react/only-export-components
-export const products: Product[] = [...verifiedProducts, ...iRobotProducts, ...importedProducts];
+function getLocalProductImage(product: Product): string {
+  return `/images/products/${product.id}.svg`;
+}
+
+export const products: Product[] = [...verifiedProducts, ...iRobotProducts, ...importedProducts]
+  .map((product) => ({...product, image: getLocalProductImage(product)}));
 const cartStorageKey = 'aurevia-cart-v1';
 
 function loadSavedCart(): CartLine[] {

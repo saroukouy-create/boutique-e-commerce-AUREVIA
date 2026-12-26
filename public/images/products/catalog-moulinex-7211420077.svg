@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Blendforce Cook, Blender chauffant, 5 programmes automatiques, 6 vitesses + Pulse, Mini hachoir" data-product-id="catalog-moulinex-7211420077">
+  <rect width="480" height="360" rx="28" fill="#f4f1ea"/>
+  <circle cx="260" cy="80" r="42" fill="#fff" opacity=".34"/>
+  <ellipse cx="240" cy="310" rx="142" ry="17" fill="#cfd5dc" opacity=".75"/>
+  <path d="M161 83h158l-12 118c-3 28-23 45-52 45h-12c-29 0-49-17-52-45z" fill="#f4f1ea" stroke="#cfd5dc" stroke-width="5"/>
+  <path d="M170 182h140l-5 25c-3 18-14 28-34 28h-10c-20 0-31-10-34-28z" fill="#cfd5dc" opacity=".72"/>
+  <path d="M149 250h182l-13 51H162z" fill="#fffdf8" stroke="#cfd5dc" stroke-width="4"/>
+  <rect x="178" y="269" width="124" height="21" rx="10" fill="#202b3a"/>
+  <circle cx="240" cy="279" r="7" fill="hsl(49, 42%, 48%)"/>
+  <rect x="185" y="64" width="110" height="17" rx="8" fill="#202b3a"/>
+</svg>

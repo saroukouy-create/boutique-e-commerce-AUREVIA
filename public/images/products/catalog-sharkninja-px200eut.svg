@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Shark StainStriker Pet - Shampouineuse Nettoyeur Détacheur Tapis, Canapé, Voiture &amp; Animaux" data-product-id="catalog-sharkninja-px200eut">
+  <rect width="480" height="360" rx="28" fill="#e9edf4"/>
+  <circle cx="350" cy="80" r="47" fill="#fff" opacity=".34"/>
+  <ellipse cx="240" cy="310" rx="142" ry="17" fill="#c9d1df" opacity=".75"/>
+  <path d="M250 74 190 259" stroke="#27334b" stroke-width="18" stroke-linecap="round"/>
+  <rect x="248" y="46" width="65" height="76" rx="19" transform="rotate(-18 248 46)" fill="#fafbff" stroke="#c9d1df" stroke-width="4"/>
+  <path d="M130 254h220v47H130z" rx="13" fill="#27334b"/>
+  <path d="M149 265h194" stroke="hsl(319, 42%, 48%)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="220" cy="159" r="13" fill="hsl(319, 42%, 48%)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="ROBOT CUISEUR XL" data-product-id="catalog-boulanger-robot-cuiseur-xl">
+  <rect width="480" height="360" rx="28" fill="#f0edf4"/>
+  <circle cx="170" cy="80" r="37" fill="#fff" opacity=".34"/>
+  <ellipse cx="240" cy="310" rx="142" ry="17" fill="#d1c9df" opacity=".75"/>
+  <ellipse cx="240" cy="254" rx="135.72" ry="26" fill="#d1c9df"/>
+  <ellipse cx="240" cy="218" rx="135.72" ry="72" fill="#342d45"/>
+  <ellipse cx="240" cy="207" rx="125.28" ry="66" fill="#fbf9ff" stroke="#d1c9df" stroke-width="5"/>
+  <ellipse cx="240" cy="203" rx="76.56" ry="39" fill="#f0edf4" stroke="#d1c9df" stroke-width="4"/>
+  <circle cx="240" cy="202" r="12" fill="#342d45"/>
+  <circle cx="240" cy="202" r="5" fill="hsl(84, 42%, 48%)"/>
+  <path d="M167 237h287.09999999999997" stroke="hsl(84, 42%, 48%)" stroke-width="6" stroke-linecap="round"/>
+</svg>

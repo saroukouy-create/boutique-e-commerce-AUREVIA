@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Robot Roomba® Max 775 Combo + base AutoWash™ - Blanc" data-product-id="irobot-max-775-white">
+  <rect width="480" height="360" rx="28" fill="#f4f1ea"/>
+  <circle cx="350" cy="80" r="47" fill="#fff" opacity=".34"/>
+  <ellipse cx="240" cy="310" rx="142" ry="17" fill="#cfd5dc" opacity=".75"/>
+  <ellipse cx="240" cy="254" rx="148.20000000000002" ry="26" fill="#cfd5dc"/>
+  <ellipse cx="240" cy="218" rx="148.20000000000002" ry="72" fill="#202b3a"/>
+  <ellipse cx="240" cy="207" rx="136.79999999999998" ry="66" fill="#fffdf8" stroke="#cfd5dc" stroke-width="5"/>
+  <ellipse cx="240" cy="203" rx="83.6" ry="39" fill="#f4f1ea" stroke="#cfd5dc" stroke-width="4"/>
+  <circle cx="240" cy="202" r="14" fill="#202b3a"/>
+  <circle cx="240" cy="202" r="5" fill="hsl(140, 42%, 48%)"/>
+  <path d="M159 237h313.5" stroke="hsl(140, 42%, 48%)" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Blend Up, Mini blender, puissant, 8 programmes automatiques, 1000W" data-product-id="catalog-moulinex-7211419846">
+  <rect width="480" height="360" rx="28" fill="#e9edf4"/>
+  <circle cx="170" cy="80" r="37" fill="#fff" opacity=".34"/>
+  <ellipse cx="240" cy="310" rx="142" ry="17" fill="#c9d1df" opacity=".75"/>
+  <path d="M165 83h150l-12 118c-3 28-23 45-52 45h-12c-29 0-49-17-52-45z" fill="#e9edf4" stroke="#c9d1df" stroke-width="5"/>
+  <path d="M174 182h132l-5 25c-3 18-14 28-34 28h-10c-20 0-31-10-34-28z" fill="#c9d1df" opacity=".72"/>
+  <path d="M153 250h174l-13 51H166z" fill="#fafbff" stroke="#c9d1df" stroke-width="4"/>
+  <rect x="182" y="269" width="116" height="21" rx="10" fill="#27334b"/>
+  <circle cx="240" cy="279" r="6" fill="hsl(332, 42%, 48%)"/>
+  <rect x="189" y="64" width="102" height="17" rx="8" fill="#27334b"/>
+</svg>

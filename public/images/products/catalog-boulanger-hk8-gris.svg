@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="HK8 Gris" data-product-id="catalog-boulanger-hk8-gris">
+  <rect width="480" height="360" rx="28" fill="#e9edf4"/>
+  <circle cx="80" cy="80" r="32" fill="#fff" opacity=".34"/>
+  <ellipse cx="240" cy="310" rx="142" ry="17" fill="#c9d1df" opacity=".75"/>
+  <rect x="157" y="86" width="166" height="172" rx="18" fill="#fafbff" stroke="#c9d1df" stroke-width="5"/>
+  <rect x="175" y="107" width="130" height="28" rx="10" fill="#27334b"/>
+  <rect x="186" y="154" width="108" height="76" rx="12" fill="#e9edf4" stroke="#c9d1df" stroke-width="4"/>
+  <path d="M199 179h82" stroke="hsl(114, 42%, 48%)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M193 276h94" stroke="#27334b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="240" cy="121" r="5" fill="hsl(114, 42%, 48%)"/>
+</svg>
