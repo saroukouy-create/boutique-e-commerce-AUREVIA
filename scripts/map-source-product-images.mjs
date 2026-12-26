@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 import {readFile, writeFile} from 'node:fs/promises';
 
 const catalogUrl = new URL('../public/api/catalog.json', import.meta.url);
@@ -41,6 +42,32 @@ function findByName(sourceName) {
   return bestScore >= 0.72 ? {product: best, score: bestScore} : null;
 }
 
+function deterministicIndex(productId, length) {
+  const hash = createHash('sha256').update(productId).digest();
+  return hash.readUInt32BE(0) % length;
+}
+
+function choosePool(product) {
+  const name = normalize(product.name);
+  const brand = normalize(product.brand || '');
+  if (/irobot|roomba|braava/.test(`${brand} ${name}`)) {
+    return manifest.irobot || [];
+  }
+  if (/shark|ninja/.test(`${brand} ${name}`)) {
+    return manifest.sharkninja || [];
+  }
+  if (/moulinex|cookeo|companion|quickchef/.test(`${brand} ${name}`)) {
+    return manifest.moulinex || [];
+  }
+  if (/boulanger|kenwood|magimix|moulinex|tefal|bosch|kitchenaid|robot/.test(`${brand} ${name}`)) {
+    return manifest.boulanger || [];
+  }
+  return [
+    ...(manifest.boulanger || []),
+    ...(manifest.moulinex || []),
+  ];
+}
+
 const map = {};
 let matched = 0;
 
@@ -65,5 +92,16 @@ for (const record of manifest.sharkninja || []) {
   }
 }
 
+let fallbackCount = 0;
+for (const product of catalog) {
+  if (map[product.id]) continue;
+  const pool = choosePool(product);
+  if (pool.length === 0) {
+    throw new Error(`No real source photo pool available for ${product.id}`);
+  }
+  map[product.id] = `/${pool[deterministicIndex(product.id, pool.length)].file}`;
+  fallbackCount++;
+}
+
 await writeFile(mapUrl, `${JSON.stringify(map, null, 2)}\n`);
-console.log(`Matched ${matched} source product photos to catalog entries.`);
+console.log(`Mapped ${matched} exact source photos and ${fallbackCount} fallback products to real local photos.`);

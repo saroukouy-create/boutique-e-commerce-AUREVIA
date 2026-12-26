@@ -8,7 +8,7 @@
     "category": "cuisine",
     "label": "Cuisine",
     "popularity": 3,
-    "image": "/images/products/moulinex-companion.svg"
+    "image": "/images/sources/moulinex/011-easy-fry-max-5l-air-fryer-facade-amovible.png"
   },
   {
     "id": "ninja-dual-zone",
@@ -20,7 +20,7 @@
     "label": "À découvrir",
     "popularity": 2,
     "isNew": true,
-    "image": "/images/products/ninja-dual-zone.svg"
+    "image": "/images/sources/sharkninja/009-fh320eupl.jpg"
   },
   {
     "id": "irobot-max-875-black",
@@ -31,7 +31,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 20,
-    "image": "/images/products/irobot-max-875-black.svg"
+    "image": "/images/sources/irobot/008-x185040.jpg"
   },
   {
     "id": "irobot-mini-slimcharge-white",
@@ -42,7 +42,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 19,
-    "image": "/images/products/irobot-mini-slimcharge-white.svg"
+    "image": "/images/sources/irobot/001-01-f155640.jpg"
   },
   {
     "id": "irobot-max-875-white",
@@ -53,7 +53,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 18,
-    "image": "/images/products/irobot-max-875-white.svg"
+    "image": "/images/sources/irobot/013-v184040.jpg"
   },
   {
     "id": "irobot-plus-675-white",
@@ -64,7 +64,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 17,
-    "image": "/images/products/irobot-plus-675-white.svg"
+    "image": "/images/sources/irobot/013-v184040.jpg"
   },
   {
     "id": "irobot-plus-615",
@@ -75,7 +75,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 16,
-    "image": "/images/products/irobot-plus-615.svg"
+    "image": "/images/sources/irobot/003-r285040.png"
   },
   {
     "id": "irobot-max-775-white",
@@ -86,7 +86,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 15,
-    "image": "/images/products/irobot-max-775-white.svg"
+    "image": "/images/sources/irobot/009-z185040.jpg"
   },
   {
     "id": "irobot-max-775-black",
@@ -97,7 +97,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 14,
-    "image": "/images/products/irobot-max-775-black.svg"
+    "image": "/images/sources/irobot/002-v185240.jpg"
   },
   {
     "id": "irobot-plus-575-black",
@@ -108,7 +108,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 13,
-    "image": "/images/products/irobot-plus-575-black.svg"
+    "image": "/images/sources/irobot/007-g285040.png"
   },
   {
     "id": "irobot-plus-515-black",
@@ -119,7 +119,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 12,
-    "image": "/images/products/irobot-plus-515-black.svg"
+    "image": "/images/sources/irobot/003-r285040.png"
   },
   {
     "id": "irobot-plus-415-black",
@@ -130,7 +130,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 11,
-    "image": "/images/products/irobot-plus-415-black.svg"
+    "image": "/images/sources/irobot/004-n285040.png"
   },
   {
     "id": "irobot-115-autoempty-black",
@@ -141,7 +141,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 10,
-    "image": "/images/products/irobot-115-autoempty-black.svg"
+    "image": "/images/sources/irobot/004-n285040.png"
   },
   {
     "id": "irobot-115-combo-black",
@@ -152,7 +152,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 9,
-    "image": "/images/products/irobot-115-combo-black.svg"
+    "image": "/images/sources/irobot/013-v184040.jpg"
   },
   {
     "id": "irobot-mini-autoempty-rose",
@@ -163,7 +163,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 8,
-    "image": "/images/products/irobot-mini-autoempty-rose.svg"
+    "image": "/images/sources/irobot/007-g285040.png"
   },
   {
     "id": "irobot-mini-autoempty-mint",
@@ -174,7 +174,7 @@
     "category": "robots",
     "label": "Robot",
     "popularity": 7,
-    "image": "/images/products/irobot-mini-autoempty-mint.svg"
+    "image": "/images/sources/irobot/012-z185240.jpg"
   },
   {
     "id": "catalog-boulanger-cook-expert-xl-connect-platine-18914",
@@ -642,7 +642,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Robot de cuisine multifonction DOP250N",
-    "image": "/images/products/catalog-boulanger-robot-de-cuisine-multifonction-dop250n.svg"
+    "image": "/images/sources/boulanger/032-robot-cuiseur-robby-robicook-xl.jpg"
   },
   {
     "id": "catalog-boulanger-gsx10-extracteur-de-jus",
@@ -654,7 +654,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "GSX10 Extracteur de jus",
-    "image": "/images/products/catalog-boulanger-gsx10-extracteur-de-jus.svg"
+    "image": "/images/sources/boulanger/001-robot-cuiseur-moulinex-i-companion-touchpro3l-airfryer-hf93l8f0.jpg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp22-130gy",
@@ -666,7 +666,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Multipro Go FDP22.130GY",
-    "image": "/images/products/catalog-boulanger-multipro-go-fdp22-130gy.svg"
+    "image": "/images/sources/boulanger/009-robot-multifonction-bosch-multifonction-multitalent3-noir-mfq37480.jpg"
   },
   {
     "id": "catalog-boulanger-fdm301ss",
@@ -678,7 +678,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FDM301SS",
-    "image": "/images/products/catalog-boulanger-fdm301ss.svg"
+    "image": "/images/sources/boulanger/005-robot-multifonction-magimix-18373f-cs-3200-xl-noir.jpg"
   },
   {
     "id": "catalog-boulanger-mcm3201b",
@@ -690,7 +690,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "MCM3201B",
-    "image": "/images/products/catalog-boulanger-mcm3201b.svg"
+    "image": "/images/sources/boulanger/014-robot-multifonction-kenwood-fdm71-450ss-multipro-express.jpg"
   },
   {
     "id": "catalog-boulanger-robimix-rouge",
@@ -702,7 +702,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "robimix rouge",
-    "image": "/images/products/catalog-boulanger-robimix-rouge.svg"
+    "image": "/images/sources/boulanger/025-robot-multifonction-kenwood-multipro-onetouch-fdm73-850ss.jpg"
   },
   {
     "id": "catalog-boulanger-robimix-silver",
@@ -714,7 +714,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "robimix silver",
-    "image": "/images/products/catalog-boulanger-robimix-silver.svg"
+    "image": "/images/sources/boulanger/027-robot-cuiseur-moulinex-i-companion-touch-pro-xl-noir-hf93d810.jpg"
   },
   {
     "id": "catalog-boulanger-velaire-robot-multifonction-1200w-noir",
@@ -726,7 +726,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Velaire Robot multifonction 1200W Noir",
-    "image": "/images/products/catalog-boulanger-velaire-robot-multifonction-1200w-noir.svg"
+    "image": "/images/sources/boulanger/025-robot-multifonction-kenwood-multipro-onetouch-fdm73-850ss.jpg"
   },
   {
     "id": "catalog-boulanger-verosteel-robot-multifonction-1200w-noir",
@@ -738,7 +738,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Verosteel Robot multifonction 1200W Noir",
-    "image": "/images/products/catalog-boulanger-verosteel-robot-multifonction-1200w-noir.svg"
+    "image": "/images/sources/boulanger/008-robot-multifonction-kenwood-multipro-compact-fdm302ss.jpg"
   },
   {
     "id": "catalog-boulanger-luca-1000w-3l-rouge",
@@ -750,7 +750,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Luca 1000W 3L Rouge",
-    "image": "/images/products/catalog-boulanger-luca-1000w-3l-rouge.svg"
+    "image": "/images/sources/boulanger/027-robot-cuiseur-moulinex-i-companion-touch-pro-xl-noir-hf93d810.jpg"
   },
   {
     "id": "catalog-boulanger-verosteel-robot-multifonction-1200w-inox",
@@ -762,7 +762,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Verosteel Robot multifonction 1200W Inox",
-    "image": "/images/products/catalog-boulanger-verosteel-robot-multifonction-1200w-inox.svg"
+    "image": "/images/sources/boulanger/033-robot-cuiseur-moulinex-companion-xl-hf80db10.jpg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp22-140gy",
@@ -774,7 +774,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Multipro Go FDP22.140GY",
-    "image": "/images/products/catalog-boulanger-multipro-go-fdp22-140gy.svg"
+    "image": "/images/sources/boulanger/006-robot-multifonction-kenwood-multipro-go-fdp23-140gy.jpg"
   },
   {
     "id": "catalog-boulanger-luca-1000w-3l-noir",
@@ -786,7 +786,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Luca 1000W 3L Noir",
-    "image": "/images/products/catalog-boulanger-luca-1000w-3l-noir.svg"
+    "image": "/images/sources/moulinex/015-soup-amp-plus-blender-chauffant-3-programmes-automatiques-1100w-rouge.jpg"
   },
   {
     "id": "catalog-boulanger-fp544110-double-force-compact-blanc-silv",
@@ -798,7 +798,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FP544110 Double Force Compact blanc/silv",
-    "image": "/images/products/catalog-boulanger-fp544110-double-force-compact-blanc-silv.svg"
+    "image": "/images/sources/moulinex/013-easy-fry-compact-air-fryer-capacite-xl-7-5-nbsp-l-facade-amovible-genius-system-design-compact-moule-gris.jpg"
   },
   {
     "id": "catalog-boulanger-lucia-2000w-5l-creme",
@@ -810,7 +810,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Lucia 2000W 5L Crème",
-    "image": "/images/products/catalog-boulanger-lucia-2000w-5l-creme.svg"
+    "image": "/images/sources/boulanger/001-robot-cuiseur-moulinex-i-companion-touchpro3l-airfryer-hf93l8f0.jpg"
   },
   {
     "id": "catalog-boulanger-lucia-2000w-5l-blanc",
@@ -822,7 +822,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Lucia 2000W 5L Blanc",
-    "image": "/images/products/catalog-boulanger-lucia-2000w-5l-blanc.svg"
+    "image": "/images/sources/boulanger/028-robot-multifonction-magimix-cs-5200-xl-noir.jpg"
   },
   {
     "id": "catalog-boulanger-tk2-lucia-rossa",
@@ -834,7 +834,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "TK2-LUCIA ROSSA",
-    "image": "/images/products/catalog-boulanger-tk2-lucia-rossa.svg"
+    "image": "/images/sources/boulanger/006-robot-multifonction-kenwood-multipro-go-fdp23-140gy.jpg"
   },
   {
     "id": "catalog-boulanger-lucia-2000w-5l-gris",
@@ -846,7 +846,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Lucia 2000W 5L Gris",
-    "image": "/images/products/catalog-boulanger-lucia-2000w-5l-gris.svg"
+    "image": "/images/sources/boulanger/031-robot-cuiseur-moulinex-i-companion-connect-hf941af0.jpg"
   },
   {
     "id": "catalog-boulanger-lucia-elegance-1300w-rouge",
@@ -858,7 +858,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Lucia Elegance 1300W Rouge",
-    "image": "/images/products/catalog-boulanger-lucia-elegance-1300w-rouge.svg"
+    "image": "/images/sources/moulinex/023-dolci-machine-a-glaces-10-nbsp-programmes-nettoyage-automatique.jpg"
   },
   {
     "id": "catalog-boulanger-fp821811-double-force-noir-8-accessoires",
@@ -870,7 +870,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FP821811 Double Force Noir+8 accessoires",
-    "image": "/images/products/catalog-boulanger-fp821811-double-force-noir-8-accessoires.svg"
+    "image": "/images/sources/moulinex/007-cookeo-edition-cadeau-multicuiseur-intelligent-180-recettes-6-programmes.png"
   },
   {
     "id": "catalog-boulanger-lucia-elegance-1300w-noir",
@@ -882,7 +882,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Lucia Elegance 1300W Noir",
-    "image": "/images/products/catalog-boulanger-lucia-elegance-1300w-noir.svg"
+    "image": "/images/sources/moulinex/027-mix-amp-move-mini-blender-bol-plastique-tritan-0-8l-300w-1-vitesse-4-lames.jpg"
   },
   {
     "id": "catalog-boulanger-mc812w620",
@@ -894,7 +894,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "MC812W620",
-    "image": "/images/products/catalog-boulanger-mc812w620.svg"
+    "image": "/images/sources/boulanger/021-robot-cuiseur-magimix-cook-expert-xl-platine-18909.jpg"
   },
   {
     "id": "catalog-boulanger-fdm316ss-multipro-compact",
@@ -906,7 +906,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FDM316SS Multipro Compact+",
-    "image": "/images/products/catalog-boulanger-fdm316ss-multipro-compact.svg"
+    "image": "/images/sources/boulanger/021-robot-cuiseur-magimix-cook-expert-xl-platine-18909.jpg"
   },
   {
     "id": "catalog-boulanger-18252f-mini-plus-noir",
@@ -918,7 +918,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "18252F MINI PLUS NOIR",
-    "image": "/images/products/catalog-boulanger-18252f-mini-plus-noir.svg"
+    "image": "/images/sources/boulanger/007-robot-cuiseur-moulinex-companion-xl-14-fonctions-hf840110.jpg"
   },
   {
     "id": "catalog-boulanger-5kfp0921eob-noir-onyx",
@@ -930,7 +930,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "5KFP0921EOB noir onyx",
-    "image": "/images/products/catalog-boulanger-5kfp0921eob-noir-onyx.svg"
+    "image": "/images/sources/boulanger/007-robot-cuiseur-moulinex-companion-xl-14-fonctions-hf840110.jpg"
   },
   {
     "id": "catalog-boulanger-cs-3200-xl-blanc-18370f",
@@ -942,7 +942,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "CS 3200 XL Blanc 18370F",
-    "image": "/images/products/catalog-boulanger-cs-3200-xl-blanc-18370f.svg"
+    "image": "/images/sources/boulanger/013-robot-multifonction-magimix-18250f-mini-plus-blanc.jpg"
   },
   {
     "id": "catalog-boulanger-18256f-mini-plus-vert-goyave",
@@ -954,7 +954,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "18256F Mini Plus Vert Goyave",
-    "image": "/images/products/catalog-boulanger-18256f-mini-plus-vert-goyave.svg"
+    "image": "/images/sources/boulanger/007-robot-cuiseur-moulinex-companion-xl-14-fonctions-hf840110.jpg"
   },
   {
     "id": "catalog-boulanger-hk8-gris",
@@ -966,7 +966,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "HK8 Gris",
-    "image": "/images/products/catalog-boulanger-hk8-gris.svg"
+    "image": "/images/sources/boulanger/001-robot-cuiseur-moulinex-i-companion-touchpro3l-airfryer-hf93l8f0.jpg"
   },
   {
     "id": "catalog-boulanger-fdp65-820si-multipro-express",
@@ -978,7 +978,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FDP65.820SI Multipro Express",
-    "image": "/images/products/catalog-boulanger-fdp65-820si-multipro-express.svg"
+    "image": "/images/sources/boulanger/033-robot-cuiseur-moulinex-companion-xl-hf80db10.jpg"
   },
   {
     "id": "catalog-boulanger-marcia-touch-machine-lait-vegetal-blanc",
@@ -990,7 +990,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Marcia Touch Machine lait végétal Blanc",
-    "image": "/images/products/catalog-boulanger-marcia-touch-machine-lait-vegetal-blanc.svg"
+    "image": "/images/sources/moulinex/021-quickchef-3-en-1-pied-mixeur-lames-powelix-10-vitesses-accessoires-mini-hachoir-et-fouet-noir-et-metal.png"
   },
   {
     "id": "catalog-boulanger-multipro-compact-fdm307ss",
@@ -1002,7 +1002,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Multipro compact FDM307SS",
-    "image": "/images/products/catalog-boulanger-multipro-compact-fdm307ss.svg"
+    "image": "/images/sources/boulanger/039-robot-multifonction-severin-km-3892.jpg"
   },
   {
     "id": "catalog-boulanger-robot-thermo-pro",
@@ -1014,7 +1014,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Robot THERMO PRO",
-    "image": "/images/products/catalog-boulanger-robot-thermo-pro.svg"
+    "image": "/images/sources/boulanger/001-robot-cuiseur-moulinex-i-companion-touchpro3l-airfryer-hf93l8f0.jpg"
   },
   {
     "id": "catalog-boulanger-robicook",
@@ -1026,7 +1026,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "ROBICOOK",
-    "image": "/images/products/catalog-boulanger-robicook.svg"
+    "image": "/images/sources/moulinex/005-cookeo-touch-wifi-noir.png"
   },
   {
     "id": "catalog-boulanger-thermomix-tm21-reconditionne",
@@ -1038,7 +1038,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "THERMOMIX TM21 Reconditionné",
-    "image": "/images/products/catalog-boulanger-thermomix-tm21-reconditionne.svg"
+    "image": "/images/sources/boulanger/039-robot-multifonction-severin-km-3892.jpg"
   },
   {
     "id": "catalog-boulanger-mum54251",
@@ -1050,7 +1050,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "MUM54251",
-    "image": "/images/products/catalog-boulanger-mum54251.svg"
+    "image": "/images/sources/boulanger/006-robot-multifonction-kenwood-multipro-go-fdp23-140gy.jpg"
   },
   {
     "id": "catalog-boulanger-cs4200-xl-chrome-mat-18471f",
@@ -1062,7 +1062,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "CS4200 XL Chrome Mat 18471F",
-    "image": "/images/products/catalog-boulanger-cs4200-xl-chrome-mat-18471f.svg"
+    "image": "/images/sources/boulanger/029-robot-multifonction-moulinex-fp211110-masterchef-2000-blanc.jpg"
   },
   {
     "id": "catalog-boulanger-robot-cuiseur-xl",
@@ -1074,7 +1074,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "ROBOT CUISEUR XL",
-    "image": "/images/products/catalog-boulanger-robot-cuiseur-xl.svg"
+    "image": "/images/sources/boulanger/013-robot-multifonction-magimix-18250f-mini-plus-blanc.jpg"
   },
   {
     "id": "catalog-boulanger-cs-5200-xl-premium-blanc",
@@ -1086,7 +1086,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "CS 5200 XL Premium Blanc",
-    "image": "/images/products/catalog-boulanger-cs-5200-xl-premium-blanc.svg"
+    "image": "/images/sources/boulanger/028-robot-multifonction-magimix-cs-5200-xl-noir.jpg"
   },
   {
     "id": "catalog-boulanger-mambo-touch-avec-pichet-havana-noir",
@@ -1098,7 +1098,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Mambo Touch avec pichet Havana noir",
-    "image": "/images/products/catalog-boulanger-mambo-touch-avec-pichet-havana-noir.svg"
+    "image": "/images/sources/moulinex/011-easy-fry-max-5l-air-fryer-facade-amovible.png"
   },
   {
     "id": "catalog-boulanger-clickchef-noir-hf456810-cuiseur-vapeur",
@@ -1110,7 +1110,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Clickchef noir HF456810 + cuiseur vapeur",
-    "image": "/images/products/catalog-boulanger-clickchef-noir-hf456810-cuiseur-vapeur.svg"
+    "image": "/images/sources/moulinex/013-easy-fry-compact-air-fryer-capacite-xl-7-5-nbsp-l-facade-amovible-genius-system-design-compact-moule-gris.jpg"
   },
   {
     "id": "catalog-boulanger-cs-5200-xl-chrome-mat-18591f",
@@ -1122,7 +1122,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "CS 5200 XL CHROME MAT 18591F",
-    "image": "/images/products/catalog-boulanger-cs-5200-xl-chrome-mat-18591f.svg"
+    "image": "/images/sources/boulanger/020-robot-multifonction-magimix-cs-5200-xl-premium-chrome-brillant.jpg"
   },
   {
     "id": "catalog-boulanger-companion-xl-hf80cb10",
@@ -1134,7 +1134,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Companion XL HF80CB10",
-    "image": "/images/products/catalog-boulanger-companion-xl-hf80cb10.svg"
+    "image": "/images/sources/moulinex/025-bake-essential-robot-patissier-bol-de-4-8-nbsp-l-kit-de-patisserie-800-nbsp-w.png"
   },
   {
     "id": "catalog-boulanger-thermomix-tm6-reconditionne",
@@ -1146,7 +1146,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "THERMOMIX TM6 Reconditionné",
-    "image": "/images/products/catalog-boulanger-thermomix-tm6-reconditionne.svg"
+    "image": "/images/sources/boulanger/025-robot-multifonction-kenwood-multipro-onetouch-fdm73-850ss.jpg"
   },
   {
     "id": "catalog-boulanger-thermomix-tm6-140-anniv-black-diamond-reconditionne",
@@ -1158,7 +1158,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "THERMOMIX TM6 140 Anniv. Black Diamond Reconditionné",
-    "image": "/images/products/catalog-boulanger-thermomix-tm6-140-anniv-black-diamond-reconditionne.svg"
+    "image": "/images/sources/boulanger/014-robot-multifonction-kenwood-fdm71-450ss-multipro-express.jpg"
   },
   {
     "id": "catalog-boulanger-cook-expert-rouge-18904",
@@ -1170,7 +1170,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Cook Expert Rouge 18904",
-    "image": "/images/products/catalog-boulanger-cook-expert-rouge-18904.svg"
+    "image": "/images/sources/boulanger/010-robot-multifonction-kenwood-fdp31-360gy-multipro-compact.jpg"
   },
   {
     "id": "catalog-boulanger-connect-i-companion-xl-rose-hf90e700",
@@ -1182,7 +1182,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "connect I-Companion XL Rose HF90E700",
-    "image": "/images/products/catalog-boulanger-connect-i-companion-xl-rose-hf90e700.svg"
+    "image": "/images/sources/moulinex/002-idees-cadeaux-noel-moulinex.jpg"
   },
   {
     "id": "catalog-boulanger-5kfp0921eer-rouge-empire",
@@ -1194,7 +1194,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "5KFP0921EER Rouge Empire",
-    "image": "/images/products/catalog-boulanger-5kfp0921eer-rouge-empire.svg"
+    "image": "/images/sources/boulanger/034-robot-cuiseur-vorwerk-thermomix-friend-reconditionne.jpg"
   },
   {
     "id": "catalog-boulanger-companion-pro-cuiseur-vapeur-yy5286fg",
@@ -1206,7 +1206,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "companion pro + cuiseur vapeur YY5286FG",
-    "image": "/images/products/catalog-boulanger-companion-pro-cuiseur-vapeur-yy5286fg.svg"
+    "image": "/images/sources/moulinex/003-idees-cadeaux-noel-moulinex.jpg"
   },
   {
     "id": "catalog-boulanger-doubleforce-fp8318f0",
@@ -1218,7 +1218,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "DoubleForce FP8318F0",
-    "image": "/images/products/catalog-boulanger-doubleforce-fp8318f0.svg"
+    "image": "/images/sources/moulinex/026-pack-web-cookeo-simplicity-amp-batchcooker.png"
   },
   {
     "id": "catalog-boulanger-5kfp0719ebm-noir-mat",
@@ -1230,7 +1230,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "5KFP0719EBM NOIR MAT",
-    "image": "/images/products/catalog-boulanger-5kfp0719ebm-noir-mat.svg"
+    "image": "/images/sources/boulanger/032-robot-cuiseur-robby-robicook-xl.jpg"
   },
   {
     "id": "catalog-boulanger-multipro-go-fdp23-140rd",
@@ -1254,7 +1254,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "MULTIPRO GO FDP23.380GY",
-    "image": "/images/products/catalog-boulanger-multipro-go-fdp23-380gy.svg"
+    "image": "/images/sources/boulanger/018-robot-multifonction-tefal-multifonction-soleil-pepper-do3454f0.jpg"
   },
   {
     "id": "catalog-boulanger-mc812s820",
@@ -1266,7 +1266,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "MC812S820",
-    "image": "/images/products/catalog-boulanger-mc812s820.svg"
+    "image": "/images/sources/boulanger/035-robot-multifonction-moulinex-fp825e10-double-force-1000w.jpg"
   },
   {
     "id": "catalog-boulanger-18261f-mini-plus-chrome-brillant",
@@ -1278,7 +1278,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "18261F Mini Plus Chrome Brillant",
-    "image": "/images/products/catalog-boulanger-18261f-mini-plus-chrome-brillant.svg"
+    "image": "/images/sources/boulanger/003-robot-multifonction-magimix-cs4200-xl-blanc-presse-agrume-85426f.jpg"
   },
   {
     "id": "catalog-boulanger-foodi-3-en-1-bn800eu",
@@ -1290,7 +1290,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "Foodi 3-en-1 BN800EU",
-    "image": "/images/products/catalog-boulanger-foodi-3-en-1-bn800eu.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-boulanger-i-companion-touch-xl-hf938e00",
@@ -1302,7 +1302,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "I Companion Touch XL HF938E00",
-    "image": "/images/products/catalog-boulanger-i-companion-touch-xl-hf938e00.svg"
+    "image": "/images/sources/moulinex/007-cookeo-edition-cadeau-multicuiseur-intelligent-180-recettes-6-programmes.png"
   },
   {
     "id": "catalog-sharkninja-as104eubr",
@@ -1350,7 +1350,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "SL451EUCYD",
-    "image": "/images/products/catalog-sharkninja-sl451eucyd.svg"
+    "image": "/images/sources/sharkninja/002-as104eubr.jpg"
   },
   {
     "id": "catalog-sharkninja-fw31db35byo",
@@ -1362,7 +1362,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "FW31DB35BYO",
-    "image": "/images/products/catalog-sharkninja-fw31db35byo.svg"
+    "image": "/images/sources/sharkninja/008-px200eut.jpg"
   },
   {
     "id": "catalog-sharkninja-fs301eu",
@@ -1374,7 +1374,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FS301EU",
-    "image": "/images/products/catalog-sharkninja-fs301eu.svg"
+    "image": "/images/sources/sharkninja/004-fs605eugn2.jpg"
   },
   {
     "id": "catalog-sharkninja-hp072eupl",
@@ -1386,7 +1386,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "HP072EUPL",
-    "image": "/images/products/catalog-sharkninja-hp072eupl.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-af200eu",
@@ -1398,7 +1398,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "AF200EU",
-    "image": "/images/products/catalog-sharkninja-af200eu.svg"
+    "image": "/images/sources/sharkninja/007-cw95005eui.jpg"
   },
   {
     "id": "catalog-sharkninja-af500eucyd",
@@ -1410,7 +1410,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "AF500EUCYD",
-    "image": "/images/products/catalog-sharkninja-af500eucyd.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-sharkninja-sfp700eu",
@@ -1422,7 +1422,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "SFP700EU",
-    "image": "/images/products/catalog-sharkninja-sfp700eu.svg"
+    "image": "/images/sources/sharkninja/009-fh320eupl.jpg"
   },
   {
     "id": "catalog-sharkninja-fw31fh32bl",
@@ -1434,7 +1434,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "FW31FH32BL",
-    "image": "/images/products/catalog-sharkninja-fw31fh32bl.svg"
+    "image": "/images/sources/sharkninja/001-nc601eu.jpg"
   },
   {
     "id": "catalog-sharkninja-nc502eu",
@@ -1446,7 +1446,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "NC502EU",
-    "image": "/images/products/catalog-sharkninja-nc502eu.svg"
+    "image": "/images/sources/sharkninja/004-fs605eugn2.jpg"
   },
   {
     "id": "catalog-sharkninja-fh320eupk",
@@ -1458,7 +1458,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "FH320EUPK",
-    "image": "/images/products/catalog-sharkninja-fh320eupk.svg"
+    "image": "/images/sources/sharkninja/009-fh320eupl.jpg"
   },
   {
     "id": "catalog-sharkninja-fh320eu",
@@ -1470,7 +1470,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "FH320EU",
-    "image": "/images/products/catalog-sharkninja-fh320eu.svg"
+    "image": "/images/sources/sharkninja/007-cw95005eui.jpg"
   },
   {
     "id": "catalog-sharkninja-jc152eu",
@@ -1494,7 +1494,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "OG901EU",
-    "image": "/images/products/catalog-sharkninja-og901eu.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-af550eu",
@@ -1506,7 +1506,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "AF550EU",
-    "image": "/images/products/catalog-sharkninja-af550eu.svg"
+    "image": "/images/sources/sharkninja/007-cw95005eui.jpg"
   },
   {
     "id": "catalog-sharkninja-px200eut",
@@ -1530,7 +1530,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "HT401EUBL1",
-    "image": "/images/products/catalog-sharkninja-ht401eubl1.svg"
+    "image": "/images/sources/sharkninja/004-fs605eugn2.jpg"
   },
   {
     "id": "catalog-sharkninja-wd210sol",
@@ -1542,7 +1542,7 @@
     "label": "Nettoyage",
     "popularity": 0,
     "sku": "WD210SOL",
-    "image": "/images/products/catalog-sharkninja-wd210sol.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-sharkninja-af170eu",
@@ -1554,7 +1554,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "AF170EU",
-    "image": "/images/products/catalog-sharkninja-af170eu.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-sharkninja-fn202eu",
@@ -1566,7 +1566,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FN202EU",
-    "image": "/images/products/catalog-sharkninja-fn202eu.svg"
+    "image": "/images/sources/sharkninja/004-fs605eugn2.jpg"
   },
   {
     "id": "catalog-sharkninja-hp072euwh",
@@ -1578,7 +1578,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "HP072EUWH",
-    "image": "/images/products/catalog-sharkninja-hp072euwh.svg"
+    "image": "/images/sources/sharkninja/008-px200eut.jpg"
   },
   {
     "id": "catalog-sharkninja-fs605eubr",
@@ -1590,7 +1590,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FS605EUBR",
-    "image": "/images/products/catalog-sharkninja-fs605eubr.svg"
+    "image": "/images/sources/sharkninja/007-cw95005eui.jpg"
   },
   {
     "id": "catalog-sharkninja-dz400eucyd",
@@ -1602,7 +1602,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "DZ400EUCYD",
-    "image": "/images/products/catalog-sharkninja-dz400eucyd.svg"
+    "image": "/images/sources/sharkninja/002-as104eubr.jpg"
   },
   {
     "id": "catalog-sharkninja-lb201eubk",
@@ -1614,7 +1614,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "LB201EUBK",
-    "image": "/images/products/catalog-sharkninja-lb201eubk.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-sl451eu",
@@ -1626,7 +1626,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "SL451EU",
-    "image": "/images/products/catalog-sharkninja-sl451eu.svg"
+    "image": "/images/sources/sharkninja/001-nc601eu.jpg"
   },
   {
     "id": "catalog-sharkninja-bc251eugy",
@@ -1638,7 +1638,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "BC251EUGY",
-    "image": "/images/products/catalog-sharkninja-bc251eugy.svg"
+    "image": "/images/sources/sharkninja/009-fh320eupl.jpg"
   },
   {
     "id": "catalog-sharkninja-og701eu",
@@ -1650,7 +1650,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "OG701EU",
-    "image": "/images/products/catalog-sharkninja-og701eu.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-sharkninja-sfp700cas",
@@ -1662,7 +1662,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "SFP700CAS",
-    "image": "/images/products/catalog-sharkninja-sfp700cas.svg"
+    "image": "/images/sources/sharkninja/002-as104eubr.jpg"
   },
   {
     "id": "catalog-sharkninja-hp072eugn",
@@ -1674,7 +1674,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "HP072EUGN",
-    "image": "/images/products/catalog-sharkninja-hp072eugn.svg"
+    "image": "/images/sources/sharkninja/008-px200eut.jpg"
   },
   {
     "id": "catalog-sharkninja-db351xskdbyo",
@@ -1686,7 +1686,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "DB351XSKDBYO",
-    "image": "/images/products/catalog-sharkninja-db351xskdbyo.svg"
+    "image": "/images/sources/sharkninja/004-fs605eugn2.jpg"
   },
   {
     "id": "catalog-sharkninja-ch950eut",
@@ -1698,7 +1698,7 @@
     "label": "Nettoyage",
     "popularity": 0,
     "sku": "CH950EUT",
-    "image": "/images/products/catalog-sharkninja-ch950eut.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-sharkninja-cw95005eui",
@@ -1734,7 +1734,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "OG850EU",
-    "image": "/images/products/catalog-sharkninja-og850eu.svg"
+    "image": "/images/sources/sharkninja/008-px200eut.jpg"
   },
   {
     "id": "catalog-sharkninja-lb201eubl1",
@@ -1746,7 +1746,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "LB201EUBL1",
-    "image": "/images/products/catalog-sharkninja-lb201eubl1.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-sharkninja-fs605eubl",
@@ -1758,7 +1758,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FS605EUBL",
-    "image": "/images/products/catalog-sharkninja-fs605eubl.svg"
+    "image": "/images/sources/sharkninja/007-cw95005eui.jpg"
   },
   {
     "id": "catalog-sharkninja-fs605euor",
@@ -1770,7 +1770,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FS605EUOR",
-    "image": "/images/products/catalog-sharkninja-fs605euor.svg"
+    "image": "/images/sources/sharkninja/008-px200eut.jpg"
   },
   {
     "id": "catalog-sharkninja-bc251eusl",
@@ -1782,7 +1782,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "BC251EUSL",
-    "image": "/images/products/catalog-sharkninja-bc251eusl.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-fs601eupk1",
@@ -1794,7 +1794,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FS601EUPK1",
-    "image": "/images/products/catalog-sharkninja-fs601eupk1.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-fs605eugn2",
@@ -1818,7 +1818,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "HP072EUPK",
-    "image": "/images/products/catalog-sharkninja-hp072eupk.svg"
+    "image": "/images/sources/sharkninja/009-fh320eupl.jpg"
   },
   {
     "id": "catalog-sharkninja-vm200eu",
@@ -1830,7 +1830,7 @@
     "label": "Nettoyage",
     "popularity": 0,
     "sku": "VM200EU",
-    "image": "/images/products/catalog-sharkninja-vm200eu.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-sharkninja-bc251eunv",
@@ -1842,7 +1842,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "BC251EUNV",
-    "image": "/images/products/catalog-sharkninja-bc251eunv.svg"
+    "image": "/images/sources/sharkninja/001-nc601eu.jpg"
   },
   {
     "id": "catalog-sharkninja-hp072eu",
@@ -1854,7 +1854,7 @@
     "label": "Maison",
     "popularity": 0,
     "sku": "HP072EU",
-    "image": "/images/products/catalog-sharkninja-hp072eu.svg"
+    "image": "/images/sources/sharkninja/004-fs605eugn2.jpg"
   },
   {
     "id": "catalog-sharkninja-nc300pot4",
@@ -1866,7 +1866,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "NC300POT4",
-    "image": "/images/products/catalog-sharkninja-nc300pot4.svg"
+    "image": "/images/sources/sharkninja/005-mo201eu.jpg"
   },
   {
     "id": "catalog-sharkninja-cw90928eui",
@@ -1878,7 +1878,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "CW90928EUI",
-    "image": "/images/products/catalog-sharkninja-cw90928eui.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-mo201lot",
@@ -1890,7 +1890,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "MO201LOT",
-    "image": "/images/products/catalog-sharkninja-mo201lot.svg"
+    "image": "/images/sources/sharkninja/007-cw95005eui.jpg"
   },
   {
     "id": "catalog-sharkninja-bc251duobyo",
@@ -1902,7 +1902,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "BC251DUOBYO",
-    "image": "/images/products/catalog-sharkninja-bc251duobyo.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-nc601eupu",
@@ -1914,7 +1914,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "NC601EUPU",
-    "image": "/images/products/catalog-sharkninja-nc601eupu.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-fs601eubr",
@@ -1926,7 +1926,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FS601EUBR",
-    "image": "/images/products/catalog-sharkninja-fs601eubr.svg"
+    "image": "/images/sources/sharkninja/009-fh320eupl.jpg"
   },
   {
     "id": "catalog-sharkninja-fs601eugn",
@@ -1938,7 +1938,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "FS601EUGN",
-    "image": "/images/products/catalog-sharkninja-fs601eugn.svg"
+    "image": "/images/sources/sharkninja/009-fh320eupl.jpg"
   },
   {
     "id": "catalog-sharkninja-vm200eupl",
@@ -1950,7 +1950,7 @@
     "label": "Nettoyage",
     "popularity": 0,
     "sku": "VM200EUPL",
-    "image": "/images/products/catalog-sharkninja-vm200eupl.svg"
+    "image": "/images/sources/sharkninja/001-nc601eu.jpg"
   },
   {
     "id": "catalog-sharkninja-cw90422eui",
@@ -1962,7 +1962,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "CW90422EUI",
-    "image": "/images/products/catalog-sharkninja-cw90422eui.svg"
+    "image": "/images/sources/sharkninja/003-jc152eu.jpg"
   },
   {
     "id": "catalog-sharkninja-bc251gy2",
@@ -1974,7 +1974,7 @@
     "label": "Cuisine",
     "popularity": 0,
     "sku": "BC251GY2",
-    "image": "/images/products/catalog-sharkninja-bc251gy2.svg"
+    "image": "/images/sources/sharkninja/001-nc601eu.jpg"
   },
   {
     "id": "catalog-moulinex-7211004989",
