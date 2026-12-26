@@ -30,6 +30,19 @@ foreach ($products as $product) {
     );
 }
 
+$generatedHashes = [];
+foreach ($products as $product) {
+    $image = $product['image'] ?? '';
+    if (!is_string($image) || !str_starts_with($image, '/images/products/')) {
+        continue;
+    }
+    $generatedHashes[] = hash_file('sha256', __DIR__ . '/../public' . $image);
+}
+expect(
+    count($generatedHashes) === count(array_unique($generatedHashes)),
+    'Every generated fallback illustration must have unique content.'
+);
+
 $pdo = new PDO('sqlite::memory:', '', '', [
     PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,

@@ -61,6 +61,58 @@ function renderProductIllustration(product) {
       <path d="M${left + width - 18} 163h22v48c0 16-10 25-22 25" fill="none" stroke="${palette.dark}" stroke-width="6"/>
       <path d="M${left + 30} 285h${width - 60}" stroke="${palette.dark}" stroke-width="8" stroke-linecap="round"/>
     `;
+  } else if (/grille-pain|toaster/.test(name)) {
+    shape = `
+      <rect x="${left - 8}" y="116" width="${width + 16}" height="151" rx="24" fill="${palette.body}" stroke="${palette.shade}" stroke-width="5"/>
+      <rect x="${left + 20}" y="137" width="${width - 40}" height="29" rx="14" fill="${palette.dark}"/>
+      <rect x="${left + 32}" y="178" width="${width - 64}" height="54" rx="11" fill="${palette.background}" stroke="${palette.shade}" stroke-width="4"/>
+      <path d="M${left + 48} 196h${width - 96}" stroke="${palette.accent}" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="${left + width - 30}" cy="151" r="7" fill="${palette.accent}"/>
+      <path d="M${left + 10} 280h${width - 20}" stroke="${palette.dark}" stroke-width="10" stroke-linecap="round"/>
+    `;
+  } else if (/glace|dolci|turbine/.test(name)) {
+    shape = `
+      <rect x="${left}" y="91" width="${width}" height="166" rx="20" fill="${palette.body}" stroke="${palette.shade}" stroke-width="5"/>
+      <rect x="${left + 18}" y="112" width="${width - 36}" height="88" rx="12" fill="${palette.background}" stroke="${palette.shade}" stroke-width="4"/>
+      <path d="M${left + 44} 190c12-47 45-71 78-71 24 0 46 14 57 38-8-6-17-9-28-9-28 0-50 21-55 48z" fill="${palette.accent}" opacity=".78"/>
+      <circle cx="${left + width / 2}" cy="193" r="16" fill="${palette.dark}"/>
+      <rect x="${left + 24}" y="267" width="${width - 48}" height="24" rx="12" fill="${palette.dark}"/>
+      <circle cx="240" cy="279" r="6" fill="${palette.accent}"/>
+    `;
+  } else if (/micro-ondes|microonde|four/.test(name)) {
+    shape = `
+      <rect x="${left}" y="82" width="${width}" height="194" rx="18" fill="${palette.body}" stroke="${palette.shade}" stroke-width="5"/>
+      <rect x="${left + 22}" y="112" width="${width - 78}" height="112" rx="8" fill="${palette.dark}"/>
+      <circle cx="${left + width - 38}" cy="129" r="10" fill="${palette.accent}"/>
+      <circle cx="${left + width - 38}" cy="167" r="10" fill="${palette.background}" stroke="${palette.shade}" stroke-width="3"/>
+      <circle cx="${left + width - 38}" cy="205" r="10" fill="${palette.background}" stroke="${palette.shade}" stroke-width="3"/>
+      <path d="M${left + 38} 197c18-35 43-54 72-54" fill="none" stroke="${palette.shade}" stroke-width="5" stroke-linecap="round"/>
+      <path d="M${left + 18} 286h${width - 36}" stroke="${palette.dark}" stroke-width="9" stroke-linecap="round"/>
+    `;
+  } else if (/bouilloire|kettle/.test(name)) {
+    shape = `
+      <path d="M${left + 18} 154h${width - 36}c0 82-31 132-82 132s-82-50-82-132z" fill="${palette.body}" stroke="${palette.shade}" stroke-width="5"/>
+      <path d="M${left + width - 40} 174c48-34 66-4 43 36" fill="none" stroke="${palette.dark}" stroke-width="9" stroke-linecap="round"/>
+      <path d="M${left + 45} 154c24-42 57-42 82 0" fill="${palette.dark}" opacity=".75"/>
+      <circle cx="240" cy="219" r="21" fill="${palette.background}" stroke="${palette.accent}" stroke-width="7"/>
+      <path d="M${left + 38} 294h${width - 76}" stroke="${palette.dark}" stroke-width="10" stroke-linecap="round"/>
+    `;
+  } else if (/robot patissier|petit menager|patisserie|bake essential/.test(name)) {
+    shape = `
+      <path d="M${left + 22} 244h${width - 44}l-18 44H${left + 40}z" fill="${palette.dark}"/>
+      <rect x="${left + 58}" y="133" width="${width - 116}" height="111" rx="${22 + variant}" fill="${palette.body}" stroke="${palette.shade}" stroke-width="5"/>
+      <path d="M${left + width - 34} 150c54 18 35 90-8 90" fill="none" stroke="${palette.dark}" stroke-width="12" stroke-linecap="round"/>
+      <path d="M${left + 70} 174c18-42 64-42 80 0" fill="${palette.shade}" opacity=".68"/>
+      <circle cx="${left + width / 2}" cy="277" r="9" fill="${palette.accent}"/>
+    `;
+  } else if (/blender|mixeur|soupe|soupe|pied/.test(name)) {
+    shape = `
+      <path d="M${left + 22} 92h${width - 44}l-14 151c-2 20-19 36-40 36h-28c-21 0-38-16-40-36z" fill="${palette.background}" stroke="${palette.shade}" stroke-width="5"/>
+      <path d="M${left + 31} 159h${width - 62}v87c0 17-13 30-30 30h-${width - 122}c-17 0-30-13-30-30z" fill="${palette.accent}" opacity=".34"/>
+      <circle cx="240" cy="131" r="12" fill="${palette.dark}"/>
+      <path d="M240 143v72" stroke="${palette.dark}" stroke-width="7"/>
+      <path d="M${left + 36} 288h${width - 72}" stroke="${palette.dark}" stroke-width="9" stroke-linecap="round"/>
+    `;
   } else if (product.category === 'nettoyage' || /nettoyage|vapeur|balai/.test(name)) {
     shape = `
       <path d="M250 74 190 259" stroke="${palette.dark}" stroke-width="${15 + variant}" stroke-linecap="round"/>

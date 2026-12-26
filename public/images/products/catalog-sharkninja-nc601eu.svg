@@ -2,10 +2,10 @@
   <rect width="480" height="360" rx="28" fill="#f0edf4"/>
   <circle cx="350" cy="80" r="47" fill="#fff" opacity=".34"/>
   <ellipse cx="240" cy="310" rx="142" ry="17" fill="#d1c9df" opacity=".75"/>
-  <rect x="145" y="86" width="190" height="172" rx="24" fill="#fbf9ff" stroke="#d1c9df" stroke-width="5"/>
-  <rect x="163" y="107" width="154" height="28" rx="10" fill="#342d45"/>
-  <rect x="174" y="154" width="132" height="76" rx="12" fill="#f0edf4" stroke="#d1c9df" stroke-width="4"/>
-  <path d="M187 179h106" stroke="hsl(356, 42%, 48%)" stroke-width="7" stroke-linecap="round"/>
-  <path d="M181 276h118" stroke="#342d45" stroke-width="10" stroke-linecap="round"/>
-  <circle cx="240" cy="121" r="8" fill="hsl(356, 42%, 48%)"/>
+  <rect x="145" y="91" width="190" height="166" rx="20" fill="#fbf9ff" stroke="#d1c9df" stroke-width="5"/>
+  <rect x="163" y="112" width="154" height="88" rx="12" fill="#f0edf4" stroke="#d1c9df" stroke-width="4"/>
+  <path d="M189 190c12-47 45-71 78-71 24 0 46 14 57 38-8-6-17-9-28-9-28 0-50 21-55 48z" fill="hsl(356, 42%, 48%)" opacity=".78"/>
+  <circle cx="240" cy="193" r="16" fill="#342d45"/>
+  <rect x="169" y="267" width="142" height="24" rx="12" fill="#342d45"/>
+  <circle cx="240" cy="279" r="6" fill="hsl(356, 42%, 48%)"/>
 </svg>

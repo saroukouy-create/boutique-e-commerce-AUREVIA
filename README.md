@@ -79,6 +79,8 @@ Chaque produit reçoit une illustration vectorielle originale distincte, stocké
 
 Les photos produits téléchargées depuis les pages sources sont conservées dans `public/images/sources` et le manifeste `public/images/source-product-map.json` associe les correspondances exactes aux produits du catalogue. Les droits d’utilisation commerciale des visuels doivent être vérifiés auprès des marques ou fournisseurs avant mise en ligne.
 
+Pour les références sans photo source vérifiée, le script `scripts/export-catalog.mjs` génère une illustration SVG locale originale, adaptée à la catégorie du produit et unique par référence.
+
 ## Gestion de la boutique
 
 - `/admin` : saisir le jeton `admin_token` pour consulter les commandes et régler les stocks.
