@@ -75,11 +75,9 @@ npm run build
 
 Le build exporte le catalogue courant de 192 produits dans `public/api/catalog.json`, puis Vite le copie dans `dist/api`. Les quatre anciennes fiches de démonstration non vérifiées ont été retirées. Les prix de commande sont recalculés côté serveur à partir de ce catalogue; le navigateur ne peut pas imposer un prix.
 
-Chaque fiche produit utilise uniquement une photo locale réelle issue des sources autorisées ou une photo officielle de la même marque/catégorie. Aucun visuel SVG illustratif n’est utilisé pour les produits.
+Chaque fiche produit utilise une photo JPEG/PNG locale, sans illustration SVG. La map `public/images/source-product-map.json` associe les produits à leurs photos; `npm run catalog:export` la régénère ainsi que le module `src/source-product-map.ts` utilisé par la boutique.
 
-Les photos produits téléchargées depuis les pages sources sont conservées dans `public/images/sources` et le manifeste `public/images/source-product-map.json` associe les correspondances exactes aux produits du catalogue. Les droits d’utilisation commerciale des visuels doivent être vérifiés auprès des marques ou fournisseurs avant mise en ligne.
-
-Pour les références sans photo source vérifiée, le script `scripts/export-catalog.mjs` génère une illustration SVG locale originale, adaptée à la catégorie du produit et unique par référence.
+Le catalogue contient 192 produits : 73 ont une correspondance exacte avec une photo source; les autres utilisent une photo de recours de marque ou de catégorie, qui peut ne pas représenter le modèle exact ou être partagée. Les photos téléchargées sont conservées dans `public/images/sources`. Vérifier les droits d’utilisation commerciale auprès des marques ou fournisseurs avant mise en ligne.
 
 ## Gestion de la boutique
 
