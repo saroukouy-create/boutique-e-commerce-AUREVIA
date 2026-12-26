@@ -20,6 +20,7 @@ import {
 import {themes} from './astryx-themes';
 import {aureviaTheme} from './aurevia';
 import {importedProducts, type Category, type Product} from './catalog';
+import {sourceProductMap} from './source-product-map';
 
 type CartLine = {productId: string; quantity: number};
 type CheckoutDetails = {email: string; termsAccepted: boolean};
@@ -34,7 +35,7 @@ const verifiedProducts: Product[] = [
     price: 699.99,
     category: 'cuisine',
     label: 'Cuisine',
-    image: 'https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=960&q=85',
+    image: sourceProductMap['moulinex-companion'],
     popularity: 3,
   },
   {
@@ -45,14 +46,13 @@ const verifiedProducts: Product[] = [
     price: 229.99,
     category: 'cuisine',
     label: 'À découvrir',
-    image: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=960&q=85',
+    image: sourceProductMap['ninja-dual-zone'],
     popularity: 2,
     isNew: true,
   },
 ];
 
-const iRobotImage =
-  'https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=960&q=85';
+const iRobotImage = sourceProductMap['irobot-max-875-black'];
 const iRobotProducts: Product[] = [
   {
     id: 'irobot-max-875-black',
@@ -213,7 +213,9 @@ const iRobotProducts: Product[] = [
 // The build-time catalog exporter reads this exact list for server-side price checks.
 // oxlint-disable-next-line react/only-export-components
 function getLocalProductImage(product: Product): string {
-  return `/images/products/${product.id}.svg`;
+  const image = sourceProductMap[product.id];
+  if (!image) throw new Error(`No real source photo mapped for product: ${product.id}`);
+  return image;
 }
 
 export const products: Product[] = [...verifiedProducts, ...iRobotProducts, ...importedProducts]
@@ -254,25 +256,25 @@ const categoryCards: {
     id: 'robots',
     title: 'Aspirateurs robots',
     copy: 'La maison propre, sans y penser',
-    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85',
+    image: sourceProductMap['irobot-max-875-black'],
   },
   {
     id: 'nettoyage',
     title: 'Aspirateurs & nettoyage',
     copy: 'Des gestes plus légers, chaque jour',
-    image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=85',
+    image: sourceProductMap['catalog-sharkninja-px200eut'],
   },
   {
     id: 'cuisine',
     title: 'Robots de cuisine',
     copy: 'Plus d’idées, moins de préparation',
-    image: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85',
+    image: sourceProductMap['catalog-boulanger-cook-expert-xl-connect-platine-18914'],
   },
   {
     id: 'maison',
     title: 'Petit électroménager',
     copy: 'Les détails qui changent la routine',
-    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85',
+    image: sourceProductMap['catalog-moulinex-7211419056'],
   },
 ];
 
@@ -1063,7 +1065,7 @@ function App() {
             </VStack>
             <VStack as="figure" className="hero-visual" gap={0}>
               <img
-                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=90"
+                src={sourceProductMap['irobot-max-875-black']}
                 alt="Salon lumineux et contemporain, au cœur d’une maison confortable"
                 fetchPriority="high"
               />

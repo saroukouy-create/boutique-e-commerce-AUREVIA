@@ -4,6 +4,7 @@ import {readFile, writeFile} from 'node:fs/promises';
 const catalogUrl = new URL('../public/api/catalog.json', import.meta.url);
 const manifestUrl = new URL('../public/images/source-product-images.json', import.meta.url);
 const mapUrl = new URL('../public/images/source-product-map.json', import.meta.url);
+const appMapUrl = new URL('../src/source-product-map.ts', import.meta.url);
 
 const catalog = JSON.parse(await readFile(catalogUrl, 'utf8'));
 const manifest = JSON.parse(await readFile(manifestUrl, 'utf8'));
@@ -104,4 +105,8 @@ for (const product of catalog) {
 }
 
 await writeFile(mapUrl, `${JSON.stringify(map, null, 2)}\n`);
+await writeFile(
+  appMapUrl,
+  `export const sourceProductMap: Record<string, string> = ${JSON.stringify(map, null, 2)};\n`,
+);
 console.log(`Mapped ${matched} exact source photos and ${fallbackCount} fallback products to real local photos.`);
