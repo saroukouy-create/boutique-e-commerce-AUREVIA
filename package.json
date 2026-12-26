@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "catalog:export": "node scripts/export-catalog.mjs",
+    "catalog:export": "node scripts/map-source-product-images.mjs && node scripts/export-catalog.mjs",
     "build": "npm run catalog:export && tsc -b && vite build",
     "lint": "oxlint",
     "test:php": "npm run catalog:export && php tests/api_test.php",

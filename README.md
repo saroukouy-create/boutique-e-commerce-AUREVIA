@@ -77,6 +77,8 @@ Le build exporte le catalogue courant de 192 produits dans `public/api/catalog.j
 
 Chaque produit reçoit une illustration vectorielle originale distincte, stockée dans `public/images/products` et servie localement. Les visuels sont générés par référence au build, sans dépendance à un CDN ; ils illustrent la catégorie et ne remplacent pas les photos exactes des modèles.
 
+Les photos produits téléchargées depuis les pages sources sont conservées dans `public/images/sources` et le manifeste `public/images/source-product-map.json` associe les correspondances exactes aux produits du catalogue. Les droits d’utilisation commerciale des visuels doivent être vérifiés auprès des marques ou fournisseurs avant mise en ligne.
+
 ## Gestion de la boutique
 
 - `/admin` : saisir le jeton `admin_token` pour consulter les commandes et régler les stocks.

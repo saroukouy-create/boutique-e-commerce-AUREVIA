@@ -1,5 +1,5 @@
 import {createHash} from 'node:crypto';
-import {mkdir, writeFile} from 'node:fs/promises';
+import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {createServer} from 'vite';
 
 const palettes = [
@@ -117,6 +117,10 @@ if (!Array.isArray(products) || products.length === 0) {
 
 const publicApiDirectory = new URL('../public/api/', import.meta.url);
 const productImageDirectory = new URL('../public/images/products/', import.meta.url);
+const sourceMap = JSON.parse(await readFile(
+  new URL('../public/images/source-product-map.json', import.meta.url),
+  'utf8',
+).catch(() => '{}'));
 await mkdir(publicApiDirectory, {recursive: true});
 await mkdir(productImageDirectory, {recursive: true});
 await Promise.all(products.map((product) => {
@@ -134,7 +138,7 @@ await writeFile(
     products.map((product) =>
       Object.fromEntries([
         ...Object.entries(product).filter(([key]) => key !== 'catalogSource' && key !== 'image'),
-        ['image', `/images/products/${product.id}.svg`],
+        ['image', sourceMap[product.id] || `/images/products/${product.id}.svg`],
       ]),
     ),
     null,
