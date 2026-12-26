@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" role="img" aria-labelledby="title">
+  <title id="title">Emblème AUREVIA</title>
+  <g fill="none" stroke="#D4AF37" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 177 126 27c3-5 8-5 11 0l87 150" stroke-width="10"/>
+    <path d="M82 176c36-12 94-12 132 0" stroke-width="7"/>
+    <path d="M9 158C54 110 101 49 145 38c27-7 49 3 76 24" stroke-width="3"/>
+    <path d="M91 111h79" stroke-width="6"/>
+  </g>
+  <g fill="#D4AF37">
+    <path d="M119 143h12v12h-12z"/>
+    <path d="M136 143h12v12h-12z"/>
+    <path d="M119 160h12v12h-12z"/>
+    <path d="M136 160h12v12h-12z"/>
+  </g>
+</svg>

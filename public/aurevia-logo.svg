@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" role="img" aria-labelledby="title description">
+  <title id="title">AUREVIA</title>
+  <desc id="description">L’excellence au cœur de votre maison.</desc>
+  <g fill="none" stroke="#D4AF37" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 177 126 27c3-5 8-5 11 0l87 150" stroke-width="10"/>
+    <path d="M82 176c36-12 94-12 132 0" stroke-width="7"/>
+    <path d="M9 158C54 110 101 49 145 38c27-7 49 3 76 24" stroke-width="3"/>
+    <path d="M91 111h79" stroke-width="6"/>
+  </g>
+  <g fill="#D4AF37">
+    <path d="M119 143h12v12h-12z"/>
+    <path d="M136 143h12v12h-12z"/>
+    <path d="M119 160h12v12h-12z"/>
+    <path d="M136 160h12v12h-12z"/>
+  </g>
+  <text x="270" y="115" fill="#0B1F44" font-family="Playfair Display, Georgia, serif" font-size="68" font-weight="500" letter-spacing="9">AUREVIA</text>
+  <path d="M272 143h28m258 0h34" stroke="#C9B08A" stroke-width="1.5"/>
+  <text x="312" y="149" fill="#6B7280" font-family="Montserrat, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing=".15">L’excellence au cœur de votre maison.</text>
+</svg>
